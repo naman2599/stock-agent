@@ -1,0 +1,301 @@
+{
+  "generated_at": "2026-12-04T04:40:57.384574",
+  "mode": "daily",
+  "disclaimer": "Informational / decision-support only. Not financial advice. Based on technical indicators and public news headlines at generation time. Markets carry risk of loss; verify independently before trading.",
+  "shortlist": [
+    {
+      "ticker": "ASIANPAINT.NS",
+      "name": "ASIANPAINT",
+      "score": 93.0,
+      "indicators": {
+        "last_close": 2588.0,
+        "rsi": 58.9,
+        "sma20": 2567.79,
+        "sma50": 2441.47,
+        "sma200": null,
+        "volume_ratio_vs_20d_avg": 0.15,
+        "high_52w": 2803.37,
+        "low_52w": 2271.63,
+        "pct_change_5d": 2.19,
+        "pct_change_20d": 7.02
+      },
+      "levels": {
+        "suggested_entry_zone": "2562.12 - 2613.88",
+        "target_price": 2795.04,
+        "stop_loss": 2465.08,
+        "risk_reward": 1.68
+      },
+      "sentiment": {
+        "label": "positive",
+        "positive_hits": 3,
+        "negative_hits": 0,
+        "flagged_headlines": [
+          "5 Paint Stocks India 2026: Strong Future Roadmaps - Univest",
+          "Asian Paints shares jump 3% after Q4 beat; brokerages see up to 34% upside but divided on outlook - Moneycontrol.com"
+        ]
+      },
+      "headlines": [
+        {
+          "title": "Asian Paints Share Price - Live NSE: ASIANPAINT Stock Price & Chart - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14U2I2TUt3bmZGekZ5VXZvNkliTmx0YzZNYVNfWjJuaU41OF9OcjVBaEltdUxaMlNlMl8zMm1QQmUwOS1jMDJHMTFDNHV1SUREWTV6TjVERW83VWR4Z3AyQld5T1N4VkR3cVBZ?oc=5",
+          "published": "Thu, 03 Dec 2026 02:23:49 GMT"
+        },
+        {
+          "title": "5 Paint Stocks India 2026: Strong Future Roadmaps - Univest",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqNWYzM1dxZE1OdDFyNU93YTZBNTNic0d1U0s4M0VNdktENU9sNTBNVUdlVjU0aWJ4QnFqQmFvZUxhRmIzaFBpckVKbHNOSF92U3lta2FXcTRPaHJhTzFoTDFRMGRWeFM1LVhpZVphTVAyQQ?oc=5",
+          "published": "Mon, 30 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Asian Paints shares jump 3% after Q4 beat; brokerages see up to 34% upside but divided on outlook - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZ1NTdWM1Uml0ejQ0VGpONDBBTG9rZ2ZyWDBkbWNPSmlDSHlRTWRVQW1NWWVWQlk3bXhrRnlzQnNFZjBDOUUtTHI2WGQwUjVjNzZmOUM4UzJnRmRNY1FJd01zNzhldVhYSG9SMjlZaVVoemdMYk9jVUpjNU1MTnhMSm9yU2RqTEM2YVExU1JYNFVqTmRKbVR0RGtDRVpfUDNfRXFMTGFsMXJJOTFOUWtlU0VxVzhIdUVwY2NWV0VkcWhEaWQ4XzdGX3ZmUERKZlMzY09fbDB2LWpsTjhyZndEMklXa1NXQjQ3cVlOelNFa9IB9AFBVV95cUxNWTBldU9GUVp6TkdxZnZGZ2xpbFZwRlg1OTFzd2xTWGt6cWpNWV9XVmtEbmFZbEw4VXJXUnE1T00tazk4dHhUQk1jeEgtRlZsVHRkSmlzMS1aNDVERTlqNFBwUVNxZ0UwaWY3Mzk5UW91NG8yVXpYVXVUem5qS0hlT0pzVU9sSHl6Z0FUMm1SZnhTY1pkRmpQUzVwMm04UmNneE1VQTJOdDZDdFRBZ0VfUVZDQzM3eV9ZRVBUNGhfSzdjZVJkT1AyZ3I2bzRaLUI1Qm1XWkNMXzlodzhhYlF6ZXoyTHVzS0VUaC1ncFA0Q1dySUJw?oc=5",
+          "published": "Mon, 01 Jun 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Asian Paints promoter Satyen A Gandhi pledges 2.5 lakh shares - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORE5DT29PWEtsUnVFYmFzOEpIUnJOZkVHUXAtZHdjOTIwUVl3enhhblQ5T3lDUk1URmVjVzNDd2swWFVmdWh2eEpvWW43aE5YdFNzZDNJSEwwclhOU3VrdjlGb0h3MFh0TElYZklWSGphaF80WkxnV1JidXZlaUNTd0JKREw4X1RwSW00UllwSlF5UXhZc2tLQk9PcDhtaVlwWHpjTXNYTEhkVVpybGlfYlpqbHNlclhMYlE?oc=5",
+          "published": "Tue, 11 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Asian Paints ASIANPAINT Promoter Meet Q2 FY27 - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRktwU2lnQzFEV0YwLVVuWm5PYXVfTS1sMHR3TjBsX3pWckd4R2o4NlEwRXhJc01rSkxLdmQza25qUWprU1FYdlFIR0JRR3RKYmpiMkF6c1FmYkZuZ2dDa3VCMXVBLWNDNUVaMnZKcVFYcFhLbUZ3djBTdkpzSW5aVlMxM3RPT29sLU80eU10VTNrN2N3YTFnSWluZ1MtTV9vSVdNMDlDSktTTy1Lb0NZdk9iVG83QXAzb1lnQ2JxU0ZoWnU4aExrSmpyR2tpczA?oc=5",
+          "published": "Tue, 24 Nov 2026 08:54:00 GMT"
+        }
+      ]
+    },
+    {
+      "ticker": "TCS.NS",
+      "name": "TCS",
+      "score": 88.0,
+      "indicators": {
+        "last_close": 2548.5,
+        "rsi": 56.8,
+        "sma20": 2484.39,
+        "sma50": 2361.81,
+        "sma200": null,
+        "volume_ratio_vs_20d_avg": 0.42,
+        "high_52w": 2640.3,
+        "low_52w": 1961.36,
+        "pct_change_5d": -0.93,
+        "pct_change_20d": 4.62
+      },
+      "levels": {
+        "suggested_entry_zone": "2523.02 - 2573.98",
+        "target_price": 2640.3,
+        "stop_loss": 2385.01,
+        "risk_reward": 0.56
+      },
+      "sentiment": {
+        "label": "positive",
+        "positive_hits": 3,
+        "negative_hits": 1,
+        "flagged_headlines": [
+          "Indian IT Stocks Rally 1.96% as TCS, Infosys and Tech Mahindra Gain Despite Global Tech Selloff - Kotak Neo",
+          "International Growth and Strategic Wins Underpin TCS\u2019 Q2 - Tata Consultancy Services",
+          "Nifty IT index crashes 2.5% amid recovery in global AI shares; TCS, Infosys lead losses - Moneycontrol.com"
+        ]
+      },
+      "headlines": [
+        {
+          "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
+          "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
+          "published": "Tue, 01 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Indian IT Stocks Rally 1.96% as TCS, Infosys and Tech Mahindra Gain Despite Global Tech Selloff - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaDRqMm9KUnNXRi1pUXRYN0VhQl9XbFgwMDRmLXltc3RWZ0xKZHZpYjAyZlhmYnlNYzJORmdUZS14UmtIdWFNS0lUOGRYaHptWG01S21ncWFLZXBxakhlNS1LQlp4VTNxdnNnMk9ZVGxOSkVUcHkyZXJpNzViU3QtUzlUNzdiQmdnVTFNZGFCQVlSQ0IzaHI4UDJDYWVSZjZId0J6ZEhVbUR6OFJUUW1MeWVBUlVlU1NzT0ZsY25GZTc4MWpCZXc?oc=5",
+          "published": "Fri, 20 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "India stocks lower at close of trade; Nifty 50 down 0.86% - Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHpnUjM4bmR1LWF0al9NTmdiQXVHZC1XQ3VlajlBNXZNalhwTXlEdGZGOHNjSWpGMW52M0pEb25qakFFNGIzOVRnZnZpejhVRXJETVg5ZGtpckd4bDhxVnlmcXFjM2JKR1d2eVR2bGRic09XZm9HU1BkdzhqdzhteDh6VDA1MlB3dmQtRTd0djBMcm4zYVhwLW9WSU5wcURxQVA0a0lwNW5BWHZjX0ItTA?oc=5",
+          "published": "Wed, 02 Dec 2026 10:32:48 GMT"
+        },
+        {
+          "title": "India shares lower at close of trade; Nifty 50 down 0.86% - Investing.com India",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDBkWGlzVTA2VkVlQWZKS3llQXJGS2M4b3VkQmJaRmtHQkwwVmMtLWNDclZlZXBPbjhBNjFhNUZTTUlmLW94cU9aQm5xMDU3VnpQWWd5WDRFVFFQVWdaNmhFN2pGT2FKUmtXVjNYMWpHYjQybDZ5R0JHU01GYmZJemVkTFpIbVY3NmhLQ1dCemJqRVdTZ0ZtZ2dUV0dMcmF1VndtWmtadXdjWkpCWElN?oc=5",
+          "published": "Wed, 02 Dec 2026 10:34:17 GMT"
+        },
+        {
+          "title": "International Growth and Strategic Wins Underpin TCS\u2019 Q2 - Tata Consultancy Services",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjZTVWliZV96UHZ3THhGODVmYVV4OG04WVlLd3NFV05VYm05YjE3ZV9tcHpCb3dLXzBfdVZIMmhkemkwR2NyMmJVUUNyUTFmQmVyZWxkcEZIYWhveDdiZ3k3N3dRUVlqSGcyS3FLSDNabDdWYjJ0MjdZR2JtM0o4cVJJX0o1Z1QyS01WSUc4cw?oc=5",
+          "published": "Thu, 08 Oct 2026 11:52:18 GMT"
+        }
+      ]
+    },
+    {
+      "ticker": "ITC.NS",
+      "name": "ITC",
+      "score": 80.0,
+      "indicators": {
+        "last_close": 299.2,
+        "rsi": 58.5,
+        "sma20": 296.12,
+        "sma50": 276.9,
+        "sma200": null,
+        "volume_ratio_vs_20d_avg": 0.15,
+        "high_52w": 310.55,
+        "low_52w": 255.0,
+        "pct_change_5d": -1.81,
+        "pct_change_20d": 6.86
+      },
+      "levels": {
+        "suggested_entry_zone": "296.21 - 302.19",
+        "target_price": 310.55,
+        "stop_loss": 284.28,
+        "risk_reward": 0.76
+      },
+      "sentiment": {
+        "label": "neutral",
+        "positive_hits": 1,
+        "negative_hits": 0,
+        "flagged_headlines": [
+          "Happiest Minds shares surge nearly 12% after CCI approves ITC Infotech stake acquisition, merger - Moneycontrol.com"
+        ]
+      },
+      "headlines": [
+        {
+          "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
+          "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
+          "published": "Tue, 01 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "ITC Infotech-Happiest Minds Merger Gets CCI Nod Ahead of Proposed Stock Market Listing - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMlEtbElUeGVmUUkzY3g1V2VpQnJ0MDlIeG1WWGxOTUFNYUNJNFhVdnNCWkR6eWNJRVZFczQyYlp4d1Vqb0kzVVhXY0FNNTlPWHlybnJESkVFYldlRW1YVnhvdmpmZk9iQTJidFVJbkgyVms1S3N0ZjBKMWo4LUVVejNmQ2FraEc5WHpPUGFEdmFVS3lpV25rWkdrS0l1ZnNwd2lVaFRwOGJUZ0tDUnJ4SXpXR0Z2Z0VtSThjaC04VTIyUQ?oc=5",
+          "published": "Thu, 03 Dec 2026 11:06:29 GMT"
+        },
+        {
+          "title": "Happiest Minds shares surge nearly 12% after CCI approves ITC Infotech stake acquisition, merger - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZU04SXpSQ1pUdnR3dVQ0enMtd19HUFFpYnFaQkd3b0VwWkJxMENyckxvZE40TTM4a3hRSklqVGw4a3hyNU1VMXBmRGpNNlBpa0hiVXNmLXN4SUxuZUFiM01OQjlsc0paUWdQYVd3ODMxY2phQlRELUlCNDBONEk5Ni1Mc0U5UlZkVjJTMUQ0LUdTT2ptVXpEbzdPNDA2eHhVLXg0WTNlQmw5ay1Xc1RmQTRtWDJsYTdvU2trLVk2Sng0TkVfMm9yZUhMU2ZKSThNTklvMVdOY0VhU1oxTGRidjAwNWE5MkRWeVNMMjBwTjfSAfYBQVVfeXFMTW1FTFdoYy1BeVVrckRSX29HMnNDM3dHREViU3RuUk5heG55OGNCczJjWXd1REdzbFc1RlktZFBUQkEyUHpPMUVUNWF6VHZvUmpkcllfSGwzeE9SYmpuc0tRaGZoVGRXNUJFX2s5N0ZEa3djQ2VzaWViMzRWVWFDbWZpSXZFM0JaWUgzRmJMY21rNU1QeS1VRG9oVHRXTFNVSHlya0h1NkpQUXpmWWFiOFUzMkpPbXNfUHdScWM0R3U4Y0EtaVRTUV9kdkpYTWFXY2kwR1BsT292RFpzUHlZZXZIdWpCMHZXeUxzdkZSdlRmaVJOcWxB?oc=5",
+          "published": "Thu, 03 Dec 2026 05:14:29 GMT"
+        },
+        {
+          "title": "ITC shares slide 4% to near 52-week low after \u20b99,437-crore block deal - BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSDlSUjZJM3doNFJjalpfRFNmdDdvTlU3aVhhejJDTThnaW4wNHg0ZW5PdWhLWWEwWkJkU2hXc2hVTkZwQXpDeWlMVC1WYTFiZ1FPMVYzaTFRNDd6RTBfVWhDdGRBbHRxYzNIb1NvSzZycjdEbEpaczV3ZW4yNV8tbGY2LTVsaktxV3RkT1JRaGs1ZFQxNVcySjNUVHVFcVFNWHRiRGVKT0ZEYVZxQklQcmw2d2NZTUY5aGs0d2tBd2IzY0RfLTVXWjMzdWZGbWxJTGNjMlRNdXhKWWJWWXfSAeQBQVVfeXFMT0xZaU9FSGh5YUN4WmkxOVNsZm4xSU9tbGZSTURMc0NlSG1vZFc3dURlRnFGNmV1Q3p3NU15SHF1b1NpRHNIUnMyVGVoMzB1NWw5LTFEVkc2bHloY3hwTHUxaFplSTNJeFU1S0QzVGhsZ3cxZy1hRlNHbndVMVBGdWktWl9mM0xUbWVlWGlRUHZHaGdHNnpyeHF2Y29GdU5uS1pld01DMk03ejBtdGNaNDVuMlZZWGswaXY3SmNuYTdiVVA4V3E4YVhnV20xMXhVSDhhRFZYemp5WkFIakxSZ2w0VktO?oc=5",
+          "published": "Fri, 16 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Tobacco Manufacturers India exits ITC Hotels; Citigroup sells Rs 799 crore Aditya Birla Capital shares to... - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPb2VPY1p0NjNLWFQtOV9MeHpIQXIweE9CZFFTWXRjSExvQzBfMzJCRzBvYklIam9DNnprWEZ4VjdsZTcxcTIyRzI1X3g3TnNKSEFZUkhTbkJRR1Rjby1OX0FwQV9MNjJQc2FEalQyeFZEbDF5ZXRCTnRlTml0OTVoYkdpNVpDR1NMREtCRXZhc1Vha003V0tad0ZYc0RRZHJsX1BZcEpBMV9xWVRxNGlmZzNJUzl6ZGNPNFFYOHFKRkd3OFVyZDlYZE5FdF9vVWpCYWx6ckpGSlBDaGNSMWJLYXFkb3JLU1lQQUI3Tm51ZWxBeWwyTnQtamY2X1JDWkVzTGN6aE9qMNIBjAJBVV95cUxOR2ZoaE9RLXZHZWQ2c2M5am5STGVUSUlOY240dzh1clh2dmgxbXU0SG1kcHA5T1BuR2h6ajUxeDNhU0JzRkZhZmhvUFYzeXl2UFBJOUdWVWlJUXMxS3BNNW95ZW9fRkFpUWxfNHNQYkJmYjBQaElsVzRyXzFLSERmeTR4cUJWalhiYTNISW9UcC1yUVVrTUFqR2FzX0ZDcnhsaExfVTNRVHFKUTFfMmo1XzgwVENFY1VxdGFSUmJfeVdYOEdKRUlyZFViRThVUDZGbDBWZmktR2lFeWRUUkltM3Y5dElod1dCZ01sWWt6U0pla3RWOEhxVFdYdnJBOVBQMHJvVlBKaHEwNnhU?oc=5",
+          "published": "Mon, 30 Nov 2026 16:34:53 GMT"
+        }
+      ]
+    },
+    {
+      "ticker": "SBIN.NS",
+      "name": "SBIN",
+      "score": 80.0,
+      "indicators": {
+        "last_close": 1121.0,
+        "rsi": 58.9,
+        "sma20": 1107.59,
+        "sma50": 1021.56,
+        "sma200": null,
+        "volume_ratio_vs_20d_avg": 0.17,
+        "high_52w": 1165.1,
+        "low_52w": 940.0,
+        "pct_change_5d": -0.26,
+        "pct_change_20d": 14.5
+      },
+      "levels": {
+        "suggested_entry_zone": "1109.79 - 1132.21",
+        "target_price": 1165.1,
+        "stop_loss": 1063.29,
+        "risk_reward": 0.76
+      },
+      "sentiment": {
+        "label": "neutral",
+        "positive_hits": 2,
+        "negative_hits": 2,
+        "flagged_headlines": [
+          "State Bank Of India Share Price Today: SBIN Falls 2.05% - Univest",
+          "State Bank of India (NSE:SBIN) jumps 4.2% this week, though earnings growth is still tracking behind five-year shareholder returns - Simply Wall St"
+        ]
+      },
+      "headlines": [
+        {
+          "title": "SBIN Share Price Today - State Bank of India on NSE/BSE - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aWHZ5LXcwV0pmVF9BUW1zdktZM3FabWptN3l2d0RpdXhfSm85ZGhJTWY1T0dOSnFCVjFFc05OcDNTOWo2YUpOR2tNZmdJYzRkQmVXaWNtWm53bUdvSTlVWA?oc=5",
+          "published": "Wed, 02 Dec 2026 08:12:04 GMT"
+        },
+        {
+          "title": "State Bank Of India Share Price Today: SBIN Falls 2.05% - Univest",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU1ZPTFpBRGIzOE5PSXlmOGVUczZCRnZvWVF0Ul8tS0tCaVJZVUNHQlBrYXRJcmRYYVd3Y0tCZDZCcHZYN3h2SXhrMmFqY0I1NWt4VS1uT2tmOVhkNTlNeE9vcVk5ZXh4b2Etb2xuUXVhRFpPa2pjanZ5TjFSY1VQUmJ3?oc=5",
+          "published": "Tue, 01 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "State Bank of India (NSE:SBIN) Announces Relocation of KFin Technologies' Corporate Office - Kalkine Media",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX2g1eVBKSGtqOVpKT0dFaDFRenlid2VkaEczQWdUbm5lRm4tTllrSFFGWTFUN3lXYUlDLUZfenNRQVhxMnFBR1BJREZpcW9tZ3hJUktZWExpdWxDTjBfeDVaYWJCSnNDQVdab3VybnhxeUhnMi1falV4Y3lBb3U5akloWmJTd0Rmcm91bThWWGRnVWRCMFJ0ZWNsbTFyUFV6ckFVS0pZdlZyWXg2alFCblNxeWc1ZGhmVmZvTEx2Rmw0azV1TnRIN0UxMDBjUQ?oc=5",
+          "published": "Mon, 30 Nov 2026 10:09:00 GMT"
+        },
+        {
+          "title": "State Bank of India (NSE:SBIN) jumps 4.2% this week, though earnings growth is still tracking behind five-year shareholder returns - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQejBkUnM0Sl9WdVdLWFV3dElHQTczSVY0OVFMRTZoUVlHWVFWTnEtTzlzRFYydC1IdFhWOXN4SjIwRmdkZDVXX3hOcnppTU9MYkMwU1dZMlM1b25QRngyanRLTXFTRDR3TWV2VDMwb2tGMGMya3ZySVhVVU1kYXRrRnQ2UnBzdS1yY1hMalJLeFJFUVBGRG9lRnJWZTNvaU9HbFBZd2NHUU1kZ3k4SEs4a0ROZVVpNEtzb3dyMVdmZWFEbmNXLUVzN0VGMWRYMFdOYUI5MHJ3?oc=5",
+          "published": "Mon, 19 Jan 2026 08:00:00 GMT"
+        },
+        {
+          "title": "State Bank of India Share Price - Live NSE/BSE Updates - ICICI Direct",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tU1lpd1NFMV9SMW1WX1BSNWtWYk9ybXd5dWUyOWc5QWxxYUpIbVpUbUNzTm9TTmR1bmxaWllCem5kQnBNQjVxUDJpV0R4Yy04MzcyY0VkeW5zRE5uSndESmJRdkw3aGttbDFoMENBVUZUbWU5?oc=5",
+          "published": "Sat, 08 Jan 2022 10:05:52 GMT"
+        }
+      ]
+    },
+    {
+      "ticker": "MARUTI.NS",
+      "name": "MARUTI",
+      "score": 80.0,
+      "indicators": {
+        "last_close": 13466.0,
+        "rsi": 58.0,
+        "sma20": 13349.35,
+        "sma50": 12286.2,
+        "sma200": null,
+        "volume_ratio_vs_20d_avg": 0.13,
+        "high_52w": 14393.45,
+        "low_52w": 11170.0,
+        "pct_change_5d": -2.17,
+        "pct_change_20d": 12.26
+      },
+      "levels": {
+        "suggested_entry_zone": "13331.34 - 13600.66",
+        "target_price": 14393.45,
+        "stop_loss": 12815.38,
+        "risk_reward": 1.43
+      },
+      "sentiment": {
+        "label": "neutral",
+        "positive_hits": 1,
+        "negative_hits": 0,
+        "flagged_headlines": [
+          "NIFTY Auto surges 4%: Maruti zooms 6%, Tata Motors PV, M&M, TVS Motor also see healthy gains; key triggers - Upstox"
+        ]
+      },
+      "headlines": [
+        {
+          "title": "Maruti Suzuki Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RNTd2UVdUcFQwTzlWUl8tX05yTHQ4c3JkeGRFUmZfRm9FMjVPTE1kRHRtel8zd2FidnF0cEVJR1ZzTV9tZmtqREd1V3pLTk9vY2NXSl9jZEpHeXpjaVlsRFVOelM1aTVNWWp5dXFvNA?oc=5",
+          "published": "Thu, 03 Dec 2026 02:06:24 GMT"
+        },
+        {
+          "title": "Should You Buy Maruti Suzuki India Limited (NSE:MARUTI) For Its Upcoming Dividend? - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY1FuVDB3MjZxdVNWcFMtWGNyVkxfck9uV3hGell0NmttWlh6V1kwU05UREExR01vUWMtVVRlQW1RaG5fc1psMHVJY2xSVkpKajRlUFRLekxuTDQ0ZHJFVEFwNXcwMURWeFhGVzFKckE4azRSd1gtNU5UZ01NU2Z4RHZKQS1acVVld1ZBUi00b0dIblBFRG9oemloUGtwcnBnSjRGNm9LU1BWRHJZcDByLWY0dEJMYjZvTmdLQmwyWmU0ZnFjbmdHcnBuU2ttOW9UU1NvNmF0Wi1GT0QzQ0RDVdIB5gFBVV95cUxNQzg4OUNESWxuWDBIZmNkNnVMQjE3OVN6aVNLdDJ5c2p2NG9GVkNrS1UtM0oxUHpIYWxHQWw3RXRTcTlTUkttQUh4TXhYQUFKcFFHTUFfV2xlLUVtSzRGUkk2aklEZTdLSzdCLTk0aDBxYVBCOVNHc21QUjVTWXVZY2RyM19XM0doYkF5WXowaTBhT2RMX1I4U041X2Qxb09hRkVMeDd3MG5KN19FbnZONDJvdXBBX1NfTkNuMTI5YVE0OTN1NTdzUlczeHNkM3kteDFCck5YUUU3RjJBdTRnb3JnMzhYQQ?oc=5",
+          "published": "Mon, 03 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "title": "NIFTY Auto surges 4%: Maruti zooms 6%, Tata Motors PV, M&M, TVS Motor also see healthy gains; key triggers - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbW1OZllZamZPLU5rWHVhYmxHNDROcFVyYWZ0dHNRX0xSWG5DdEprQzlHVF8zT2UxMlRGTEswdWs0X2VTTG5wbkFUQTBEb3NKNkVXUDNWdkJXbjFPbmtWb0lxeTZMOE5zLVlRbnpaNE1HelljOTB0bzNXd3JpVVpzdlU4a1VzaVJtajVoSm83dXRPYkViWTY1cm15ZUJ6c3NjZ2E0c3AxY3VZWVRVVFNrM291TXFjeUdoWG1MZ25RdFQ5ekI0eXVDY2xZbklKVU83ZVRITEJaMWh5SDdta0RzOTk1aHRnYlltMkVuTG1B?oc=5",
+          "published": "Wed, 18 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Maruti Suzuki India Share Price - Live NSE/BSE Updates - ICICI Direct",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oUW9wcUJKZjB0cUdRR016aF8zaHpsc05LcGlyOExtRGFwNE45c2J2azhZSnNvUEJOMGJwcjVuMGwwdkp5a3ZsWlp5Vm9hUVNCNi1ZcVE5YnM3Q2VkYmNJUkp5RFlfX0RhMW5CY0xWS014bWZVdHI2UzRR?oc=5",
+          "published": "Sat, 08 Jan 2022 03:11:14 GMT"
+        },
+        {
+          "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
+          "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
+          "published": "Tue, 01 Dec 2026 08:00:00 GMT"
+        }
+      ]
+    }
+  ]
+}
