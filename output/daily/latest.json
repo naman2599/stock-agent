@@ -1,29 +1,89 @@
 {
-  "generated_at": "2026-12-04T04:40:57.384574",
+  "generated_at": "2026-12-06T10:44:11.006018",
   "mode": "daily",
   "disclaimer": "Informational / decision-support only. Not financial advice. Based on technical indicators and public news headlines at generation time. Markets carry risk of loss; verify independently before trading.",
   "shortlist": [
+    {
+      "ticker": "TCS.NS",
+      "name": "TCS",
+      "score": 93.0,
+      "indicators": {
+        "last_close": 2546.0,
+        "rsi": 56.6,
+        "sma20": 2484.27,
+        "sma50": 2361.76,
+        "sma200": null,
+        "volume_ratio_vs_20d_avg": 1.01,
+        "high_52w": 2640.3,
+        "low_52w": 1961.36,
+        "pct_change_5d": -1.03,
+        "pct_change_20d": 4.52
+      },
+      "levels": {
+        "suggested_entry_zone": "2520.54 - 2571.46",
+        "target_price": 2640.3,
+        "stop_loss": 2384.9,
+        "risk_reward": 0.59
+      },
+      "sentiment": {
+        "label": "positive",
+        "positive_hits": 3,
+        "negative_hits": 0,
+        "flagged_headlines": [
+          "India's Sensex slumps to 32-month low on oil surge, foreign exodus - Reuters",
+          "TCS shares rise as AI revenue offsets sluggish growth, lifts Indian IT stocks - Yahoo Finance Australia",
+          "IT shares crash after three-day rally, TCS nosedives 8 per cent - The New Indian Express"
+        ]
+      },
+      "headlines": [
+        {
+          "title": "India's Sensex slumps to 32-month low on oil surge, foreign exodus - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRGc3d3VfemdCVm9OMG8tZFo3MFpXMmtQR3paUW9yMWFia0txelBIS0w2M3RSeDdRdzV2WkR0WmU2ZFdNVkUyUWJMbWQ1YVA0M3d0Y3hRQkMxa3FlMDMtSXZ1OHF6UWNaTzRmTklWVnpSNHp2bzdRT0F3SlNvVzVFQ0trU21MeHlOMmU4R3U1c0NNTmw0dGtoT1lORzRBOGdTaUMyRjFtWFc4bXdsemFV?oc=5",
+          "published": "Thu, 08 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "TCS Reaffirms US Hiring Plans Amid PERM Update; Shares Rise 5.06% - HDFC Sky",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HNkw5eUQzQW5iZFlPbENqbm1nX0g4TWVCbjJfTWVwWmV0aUJZNnVweWNPbXdqSG9PdWRqdGNxeERxd3ZpNWFoeUJEY0hvNE05VldWV3dQNW1BRVcwWWVlNFZCX2g4b21GUUtKclk1NllISEQ4OWZBcWViNlYzQQ?oc=5",
+          "published": "Fri, 09 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "TCS shares rise as AI revenue offsets sluggish growth, lifts Indian IT stocks - Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRFZoTlFfelVnNGIwWUpiaEs1ZlVVc1hwMEpPcllZc2FUMkhlYl9IekVQRlg2S3VfZDNWYW9LZmV1dTBvUllsVFhoLVhBUnpEcFNFemptTF9MSDNnUW9rb2lhdlA3LVQ5TWtJRzcwd3lWQXdPVFpHdVRhZEg4OFc2UA?oc=5",
+          "published": "Thu, 08 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "TCS, Infosys, HCLTech rise up to 4%: Why are IT stocks rising today? - India Today",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZkdUdjlGR3gwV0x1SF9zVEZtRzExUUVOcHl5OVV0bkhNb2xrWERBWGo3N0JxYktPa0dzVlRpOXFwcEtjd2lzcS1KWm1YU0t2a1haeUNaLTlpUmY4N09sVk55SzdSTDN5M3BITjI4bnZ1QVZtXzBnWFZHY3BWRU52WE5DdTRyVnowOEZTSjFnZUMzUks1OGdoVHA5UHBrdV9Fb1F4ZnlqcTh0UEp3SXotam9LcHpFQTN5YXI3ZFAyblJoZS1YZ0VtWXpDWmRmazUxQ3RIcXFadW5ybUhyNUw2UlJwdkJCdXFqbXFZ0gHwAUFVX3lxTE8teHFDUlc5N2xzZ0FLMUM2ZTRhX3llT2JnTVdBVngyTl90cjZJbUlHREpwYWZCY1JpbUdDd3FRaW9TbnRfMXNHTUpBekh0NExMM1BIajNDekJkZ1l6dW92UUtkR3lpT1JQbnFyYU03dHQ1SVFNem5oQzdYeXlZOVJvdWVMQ04zNU5JZVVtSm1WLXdRbmZ3QXZ5aC1YekpfSDFPalRZaDM2UmlfZ0NvMWNVdWdNbnJWRndXeHU5Z1g3eVNmb0x2TVcyb0ZHMVFUZzFRUkpXWGdrR21KWmhjdmpIVVpEVlpuelhkdlY1dXlmSA?oc=5",
+          "published": "Fri, 10 Jul 2026 07:00:00 GMT"
+        },
+        {
+          "title": "IT shares crash after three-day rally, TCS nosedives 8 per cent - The New Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZldUTmlCaFhwNGFCTGl4Sy1sa1ZmUWxzQU9uOXNkNEtZMnMwUWRTUGxxT0x4SWZxeWV5QjF0aFNnZDJUOFRuNlo0TzU4SnVsN3pFaHlyRmJGd0JvNFZ4dlpXMjVna3VHMDNqUlc2b2VfM3p3NUFoMjFQajJBXzRHQW5yNTVlczFBRUtxS0tza25ieXF3X3BSckVDaGNWN3RGS1d2MHR4ZUVIZlY1TGZpblotbm5YeUHSAcQBQVVfeXFMTjZTNFVJSm9LWUJreDdycHp1bm5veExTRFpoTVVBZGJiQnliQVdNUlp3SklQVU5RcjNmT1RIbW5PbVI3Q2hVOXpUMEF1X1RyaGFNdmw4dlM0bnU0RTRvbGg3YlJHcUtEbUdvN3ZhWkFGTkZuV3gwcWhaOGVrVTl0QWpTVFZOb1VvUWZPX1FQdjhJUGFiQXJ0d3lyVFl0OGVvRUd0WmgwYm9KekhJbloyVTVWSWRrdG8wWTFYYWN1aVpmNFM2cQ?oc=5",
+          "published": "Wed, 03 Jun 2026 07:00:00 GMT"
+        }
+      ]
+    },
     {
       "ticker": "ASIANPAINT.NS",
       "name": "ASIANPAINT",
       "score": 93.0,
       "indicators": {
-        "last_close": 2588.0,
-        "rsi": 58.9,
-        "sma20": 2567.79,
-        "sma50": 2441.47,
+        "last_close": 2576.3,
+        "rsi": 57.2,
+        "sma20": 2567.2,
+        "sma50": 2441.24,
         "sma200": null,
-        "volume_ratio_vs_20d_avg": 0.15,
+        "volume_ratio_vs_20d_avg": 0.51,
         "high_52w": 2803.37,
         "low_52w": 2271.63,
-        "pct_change_5d": 2.19,
-        "pct_change_20d": 7.02
+        "pct_change_5d": 1.73,
+        "pct_change_20d": 6.53
       },
       "levels": {
-        "suggested_entry_zone": "2562.12 - 2613.88",
-        "target_price": 2795.04,
-        "stop_loss": 2465.08,
-        "risk_reward": 1.68
+        "suggested_entry_zone": "2550.54 - 2602.06",
+        "target_price": 2782.4,
+        "stop_loss": 2464.51,
+        "risk_reward": 1.84
       },
       "sentiment": {
         "label": "positive",
@@ -38,7 +98,7 @@
         {
           "title": "Asian Paints Share Price - Live NSE: ASIANPAINT Stock Price & Chart - Upstox",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14U2I2TUt3bmZGekZ5VXZvNkliTmx0YzZNYVNfWjJuaU41OF9OcjVBaEltdUxaMlNlMl8zMm1QQmUwOS1jMDJHMTFDNHV1SUREWTV6TjVERW83VWR4Z3AyQld5T1N4VkR3cVBZ?oc=5",
-          "published": "Thu, 03 Dec 2026 02:23:49 GMT"
+          "published": "Thu, 03 Dec 2026 18:35:50 GMT"
         },
         {
           "title": "5 Paint Stocks India 2026: Strong Future Roadmaps - Univest",
@@ -51,249 +111,185 @@
           "published": "Mon, 01 Jun 2026 07:00:00 GMT"
         },
         {
-          "title": "Asian Paints promoter Satyen A Gandhi pledges 2.5 lakh shares - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORE5DT29PWEtsUnVFYmFzOEpIUnJOZkVHUXAtZHdjOTIwUVl3enhhblQ5T3lDUk1URmVjVzNDd2swWFVmdWh2eEpvWW43aE5YdFNzZDNJSEwwclhOU3VrdjlGb0h3MFh0TElYZklWSGphaF80WkxnV1JidXZlaUNTd0JKREw4X1RwSW00UllwSlF5UXhZc2tLQk9PcDhtaVlwWHpjTXNYTEhkVVpybGlfYlpqbHNlclhMYlE?oc=5",
-          "published": "Tue, 11 Aug 2026 07:00:00 GMT"
-        },
-        {
           "title": "Asian Paints ASIANPAINT Promoter Meet Q2 FY27 - Kalkine India",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRktwU2lnQzFEV0YwLVVuWm5PYXVfTS1sMHR3TjBsX3pWckd4R2o4NlEwRXhJc01rSkxLdmQza25qUWprU1FYdlFIR0JRR3RKYmpiMkF6c1FmYkZuZ2dDa3VCMXVBLWNDNUVaMnZKcVFYcFhLbUZ3djBTdkpzSW5aVlMxM3RPT29sLU80eU10VTNrN2N3YTFnSWluZ1MtTV9vSVdNMDlDSktTTy1Lb0NZdk9iVG83QXAzb1lnQ2JxU0ZoWnU4aExrSmpyR2tpczA?oc=5",
           "published": "Tue, 24 Nov 2026 08:54:00 GMT"
+        },
+        {
+          "title": "Dividend stocks: LIC, Asian Paints, 28 others to remain in focus next week - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaVJQbmFRR1JKSjRTQ09RNmhienJMOEVreUZCSmFxb1YydEtJb29tdjhJMjJZNXUyQ2dVVWw3dmNoRDFvLUk0enNzZTlxVVlBZTV4VGNRRFBneEpwRWh1OTBMMURucUNxV1dzd0RQaUgyM1BmRFlaYTh0VjFJZTdBNnhzdUotcXVCYV8zMkV4WlR0MDluazVybUwwdDdBOURzd3lwTEwtWnhKMWw4bFUtREtVdVI3U1ZyY2Y5MTNEQ09rU2hoeFNydjN6ZEJzcllhNHozZ9IB2gFBVV95cUxQN21YbG0zcDVOUFdVQmJ4Q000TEpPNGJ3ZHktQmhWY1E3TDYya3p5NWlueHVLU2lzS0J1NzhTRloxOE51bFcxYlpOaVhhWXBKb2YwLXRlY3pNUldvdUI1czB5ejh5eWJpS1NiSUtvcWZXMkNwZmlTUDNmLUhueTRQX1ROTEZWc2QzLWxmVHNvclRNMEtyaGYwMGlQUnczRk5lTlZ5dHQwZmo0OTF2M2hnWktSQ3BoYjFJaDR4R2dFVlZoZHJ6blRLU3EwZ0Z4RFdBRWZyWUQxMk9mZw?oc=5",
+          "published": "Fri, 19 Jun 2026 07:00:00 GMT"
         }
       ]
     },
     {
-      "ticker": "TCS.NS",
-      "name": "TCS",
-      "score": 88.0,
+      "ticker": "AXISBANK.NS",
+      "name": "AXISBANK",
+      "score": 90.0,
       "indicators": {
-        "last_close": 2548.5,
-        "rsi": 56.8,
-        "sma20": 2484.39,
-        "sma50": 2361.81,
+        "last_close": 1443.0,
+        "rsi": 67.3,
+        "sma20": 1373.88,
+        "sma50": 1289.1,
         "sma200": null,
-        "volume_ratio_vs_20d_avg": 0.42,
-        "high_52w": 2640.3,
-        "low_52w": 1961.36,
-        "pct_change_5d": -0.93,
-        "pct_change_20d": 4.62
+        "volume_ratio_vs_20d_avg": 1.52,
+        "high_52w": 1446.0,
+        "low_52w": 1186.5,
+        "pct_change_5d": 4.56,
+        "pct_change_20d": 17.13
       },
       "levels": {
-        "suggested_entry_zone": "2523.02 - 2573.98",
-        "target_price": 2640.3,
-        "stop_loss": 2385.01,
-        "risk_reward": 0.56
+        "suggested_entry_zone": "1428.57 - 1457.43",
+        "target_price": 1446.0,
+        "stop_loss": 1318.92,
+        "risk_reward": 0.02
       },
       "sentiment": {
-        "label": "positive",
-        "positive_hits": 3,
-        "negative_hits": 1,
-        "flagged_headlines": [
-          "Indian IT Stocks Rally 1.96% as TCS, Infosys and Tech Mahindra Gain Despite Global Tech Selloff - Kotak Neo",
-          "International Growth and Strategic Wins Underpin TCS\u2019 Q2 - Tata Consultancy Services",
-          "Nifty IT index crashes 2.5% amid recovery in global AI shares; TCS, Infosys lead losses - Moneycontrol.com"
-        ]
+        "label": "neutral",
+        "positive_hits": 0,
+        "negative_hits": 0,
+        "flagged_headlines": []
       },
       "headlines": [
         {
-          "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
-          "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
-          "published": "Tue, 01 Dec 2026 08:00:00 GMT"
+          "title": "Axis Bank ESOP Allotment December 2026 | NSE:AXISBANK - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRVUtYy1WUHRGZlZ6R2lhSlFyQUk0aTBFTFpZWGkwSGVoMlRlamNpbU96Umw1dVRNd3dSMmlHc3VVWjVkVlRNRkVqYTFfN2F0UGx2VlA2ZnZHZUlTRDZLVzA2ek1aMllZQXg4ZnNIZ3hQV0NFNUF5X1FSNTAyb1dsR1NNUklMMkdvN0pZbmdTR01vRnZacHdfSF85VFAxSm1MN1pqcnM4bmtlM1gxQ1NXZnhvZGYwM0g5cFRISXhvRjhRT2lnSWc?oc=5",
+          "published": "Tue, 01 Dec 2026 15:25:00 GMT"
         },
         {
-          "title": "Indian IT Stocks Rally 1.96% as TCS, Infosys and Tech Mahindra Gain Despite Global Tech Selloff - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaDRqMm9KUnNXRi1pUXRYN0VhQl9XbFgwMDRmLXltc3RWZ0xKZHZpYjAyZlhmYnlNYzJORmdUZS14UmtIdWFNS0lUOGRYaHptWG01S21ncWFLZXBxakhlNS1LQlp4VTNxdnNnMk9ZVGxOSkVUcHkyZXJpNzViU3QtUzlUNzdiQmdnVTFNZGFCQVlSQ0IzaHI4UDJDYWVSZjZId0J6ZEhVbUR6OFJUUW1MeWVBUlVlU1NzT0ZsY25GZTc4MWpCZXc?oc=5",
+          "title": "Stocks to watch: Voltas, Dilip Buildcon, Paytm, NLC India, Axis Bank, PNB - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZEZwTDhHNHpFUmxjS2lKbExBTUhBYXpvWTdybEVRT2xHZjBzOV9iSTI0aDFGd0lNTy03d1JLUkNGcDBjUjRoUy1BUkN2akxNaW5BVnFtbjl2U1ZWUXNrRmQtTDlSekVfenlhSmozUVFiNXRxNlpVSF95bTNlZktRMGRDeHUtdVZJajIwTk9CT1ptbTFRTnFzU0t6eEN6b2h4LThlZDRNWEthbTNfZV81eFktdk9tOW1VaXJfUjJ2ZTh4U1R2a1VhVUlaSkhHU3fSAdQBQVVfeXFMTWFQeU9qMkxuRTY5UzZWOEhHNlRVZ2dfLW16ampRS0VWR2I1WHl2SW5mUEJfbXI4MkdQWE4xYVVqZTlrTF9EUG9WNUpVbDNpZFROWEZFZ3duRERsM2tGdm9RNk5vTXZiVVBYNjFfY2lwRmRLRmJhb2lHcVF2ZDRJYkxxeUVHRTlnV3FVM3RTaDl4Z0VyS3dHZW9MYV9ieUdvZEh2ZTNpdVRVVHhheHRLRjFiQlJlNkhqVHR3cXlaZ2pOOEpETzIzVW52OThIODJLUi1QQkU?oc=5",
           "published": "Fri, 20 Nov 2026 08:00:00 GMT"
         },
         {
-          "title": "India stocks lower at close of trade; Nifty 50 down 0.86% - Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHpnUjM4bmR1LWF0al9NTmdiQXVHZC1XQ3VlajlBNXZNalhwTXlEdGZGOHNjSWpGMW52M0pEb25qakFFNGIzOVRnZnZpejhVRXJETVg5ZGtpckd4bDhxVnlmcXFjM2JKR1d2eVR2bGRic09XZm9HU1BkdzhqdzhteDh6VDA1MlB3dmQtRTd0djBMcm4zYVhwLW9WSU5wcURxQVA0a0lwNW5BWHZjX0ItTA?oc=5",
-          "published": "Wed, 02 Dec 2026 10:32:48 GMT"
+          "title": "Trade Spotlight: How should you trade Sagility, Graphite India, Axis Bank, Apollo Hospitals, Oberoi Realty, TD Power Systems, and others on September 1? - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNa0pNVDBmMmxoLUlUSVZZZUFSZkh3aVY4WTJTTEFwemlPM1lRdG4wWlYtcDQxalJ1UDZVampUOWpUQldsV05YaTcybjB3UE1lRWpUV2lhRVRKSlJGUWZNc29FMzF1VHFQc0gxaWl4WTd5Y3EzY05NNWdQZzQtNlpyX1M5MnMyMWZwaFpLOG8tX2g0WFdRQmY1ZExvdlJZV2dPVGlma2t2SFp2M0U5aWFZM0FiSjdYbVkxUEQwQ2ZIWVItX0N0MkdLRnpZMlZNTzZTMFZGUEd3aUx5eW83Q3V2QkN4TDNXbi1VOEVwZ056QzJ1U0drSmlqYi0xM1lxWmdzLUY3czRHNU5VWWJfdUVzeE9rek1BdG9taVQ4SkdGa3pzd2sxN0RhNUZhcVdtR0NNSjRB?oc=5",
+          "published": "Tue, 01 Sep 2026 07:00:00 GMT"
         },
         {
-          "title": "India shares lower at close of trade; Nifty 50 down 0.86% - Investing.com India",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDBkWGlzVTA2VkVlQWZKS3llQXJGS2M4b3VkQmJaRmtHQkwwVmMtLWNDclZlZXBPbjhBNjFhNUZTTUlmLW94cU9aQm5xMDU3VnpQWWd5WDRFVFFQVWdaNmhFN2pGT2FKUmtXVjNYMWpHYjQybDZ5R0JHU01GYmZJemVkTFpIbVY3NmhLQ1dCemJqRVdTZ0ZtZ2dUV0dMcmF1VndtWmtadXdjWkpCWElN?oc=5",
-          "published": "Wed, 02 Dec 2026 10:34:17 GMT"
+          "title": "Axis Bank gets final nod to list $300 million senior notes on India INX, NSE IX - CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUVVCb2l2X2Noenlvb3ZjTXlRNUFzM1E0eHpranh4TGcyeWZkamN2bDhiVzRwbXZQTGNERVlNRjl2SC1mVC1xYWFvTHp2ODgxRWhfd3I3ODhqVlVxd2pwTXNwV0VPN1NNX3FhNHRCdVMyRDNFNlJTNG5KdmQwWkxOTy1zYk5mR1VOWElDLURkc1F3X1F2cklFQmVjdERnTWRLSm1KQ1RzSi1mZDdxbVZycFlUNGFmaHE4Vmg4UG1GTFI2allVS2swODN5c2dVd2xfZ3BKSmdsV1fSAd4BQVVfeXFMTy1ZWWZ5TmFuOVYxOXAzSmNNNGVQSUpTSjlxQ21fYnY1OFNDSkN4anEzNDlENkNSRHBIcTRua0lrM3VpdXBZWFZRemFQcl9pTHhSNjl3NkxjN1ZIYUtXYmpJdWw1X3ZsczVHa2Q3eWc0QlI5WkdXVC11UzQ5WEpSem1yN084aF84YklOc1c5YmJmYnNyMUplT1FwaF9QV3VuRm9nc2dHSTF4a0ItVzNmN05lY1VqM3ZhQjhMT2FPdXhDdUlSVkdiQTZKSDR0SkQxOWNmZ3VQZ3FhenNMdTNB?oc=5",
+          "published": "Fri, 21 Aug 2026 07:00:00 GMT"
         },
         {
-          "title": "International Growth and Strategic Wins Underpin TCS\u2019 Q2 - Tata Consultancy Services",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjZTVWliZV96UHZ3THhGODVmYVV4OG04WVlLd3NFV05VYm05YjE3ZV9tcHpCb3dLXzBfdVZIMmhkemkwR2NyMmJVUUNyUTFmQmVyZWxkcEZIYWhveDdiZ3k3N3dRUVlqSGcyS3FLSDNabDdWYjJ0MjdZR2JtM0o4cVJJX0o1Z1QyS01WSUc4cw?oc=5",
-          "published": "Thu, 08 Oct 2026 11:52:18 GMT"
-        }
-      ]
-    },
-    {
-      "ticker": "ITC.NS",
-      "name": "ITC",
-      "score": 80.0,
-      "indicators": {
-        "last_close": 299.2,
-        "rsi": 58.5,
-        "sma20": 296.12,
-        "sma50": 276.9,
-        "sma200": null,
-        "volume_ratio_vs_20d_avg": 0.15,
-        "high_52w": 310.55,
-        "low_52w": 255.0,
-        "pct_change_5d": -1.81,
-        "pct_change_20d": 6.86
-      },
-      "levels": {
-        "suggested_entry_zone": "296.21 - 302.19",
-        "target_price": 310.55,
-        "stop_loss": 284.28,
-        "risk_reward": 0.76
-      },
-      "sentiment": {
-        "label": "neutral",
-        "positive_hits": 1,
-        "negative_hits": 0,
-        "flagged_headlines": [
-          "Happiest Minds shares surge nearly 12% after CCI approves ITC Infotech stake acquisition, merger - Moneycontrol.com"
-        ]
-      },
-      "headlines": [
-        {
-          "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
-          "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
-          "published": "Tue, 01 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "ITC Infotech-Happiest Minds Merger Gets CCI Nod Ahead of Proposed Stock Market Listing - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMlEtbElUeGVmUUkzY3g1V2VpQnJ0MDlIeG1WWGxOTUFNYUNJNFhVdnNCWkR6eWNJRVZFczQyYlp4d1Vqb0kzVVhXY0FNNTlPWHlybnJESkVFYldlRW1YVnhvdmpmZk9iQTJidFVJbkgyVms1S3N0ZjBKMWo4LUVVejNmQ2FraEc5WHpPUGFEdmFVS3lpV25rWkdrS0l1ZnNwd2lVaFRwOGJUZ0tDUnJ4SXpXR0Z2Z0VtSThjaC04VTIyUQ?oc=5",
-          "published": "Thu, 03 Dec 2026 11:06:29 GMT"
-        },
-        {
-          "title": "Happiest Minds shares surge nearly 12% after CCI approves ITC Infotech stake acquisition, merger - Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZU04SXpSQ1pUdnR3dVQ0enMtd19HUFFpYnFaQkd3b0VwWkJxMENyckxvZE40TTM4a3hRSklqVGw4a3hyNU1VMXBmRGpNNlBpa0hiVXNmLXN4SUxuZUFiM01OQjlsc0paUWdQYVd3ODMxY2phQlRELUlCNDBONEk5Ni1Mc0U5UlZkVjJTMUQ0LUdTT2ptVXpEbzdPNDA2eHhVLXg0WTNlQmw5ay1Xc1RmQTRtWDJsYTdvU2trLVk2Sng0TkVfMm9yZUhMU2ZKSThNTklvMVdOY0VhU1oxTGRidjAwNWE5MkRWeVNMMjBwTjfSAfYBQVVfeXFMTW1FTFdoYy1BeVVrckRSX29HMnNDM3dHREViU3RuUk5heG55OGNCczJjWXd1REdzbFc1RlktZFBUQkEyUHpPMUVUNWF6VHZvUmpkcllfSGwzeE9SYmpuc0tRaGZoVGRXNUJFX2s5N0ZEa3djQ2VzaWViMzRWVWFDbWZpSXZFM0JaWUgzRmJMY21rNU1QeS1VRG9oVHRXTFNVSHlya0h1NkpQUXpmWWFiOFUzMkpPbXNfUHdScWM0R3U4Y0EtaVRTUV9kdkpYTWFXY2kwR1BsT292RFpzUHlZZXZIdWpCMHZXeUxzdkZSdlRmaVJOcWxB?oc=5",
-          "published": "Thu, 03 Dec 2026 05:14:29 GMT"
-        },
-        {
-          "title": "ITC shares slide 4% to near 52-week low after \u20b99,437-crore block deal - BusinessLine",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSDlSUjZJM3doNFJjalpfRFNmdDdvTlU3aVhhejJDTThnaW4wNHg0ZW5PdWhLWWEwWkJkU2hXc2hVTkZwQXpDeWlMVC1WYTFiZ1FPMVYzaTFRNDd6RTBfVWhDdGRBbHRxYzNIb1NvSzZycjdEbEpaczV3ZW4yNV8tbGY2LTVsaktxV3RkT1JRaGs1ZFQxNVcySjNUVHVFcVFNWHRiRGVKT0ZEYVZxQklQcmw2d2NZTUY5aGs0d2tBd2IzY0RfLTVXWjMzdWZGbWxJTGNjMlRNdXhKWWJWWXfSAeQBQVVfeXFMT0xZaU9FSGh5YUN4WmkxOVNsZm4xSU9tbGZSTURMc0NlSG1vZFc3dURlRnFGNmV1Q3p3NU15SHF1b1NpRHNIUnMyVGVoMzB1NWw5LTFEVkc2bHloY3hwTHUxaFplSTNJeFU1S0QzVGhsZ3cxZy1hRlNHbndVMVBGdWktWl9mM0xUbWVlWGlRUHZHaGdHNnpyeHF2Y29GdU5uS1pld01DMk03ejBtdGNaNDVuMlZZWGswaXY3SmNuYTdiVVA4V3E4YVhnV20xMXhVSDhhRFZYemp5WkFIakxSZ2w0VktO?oc=5",
-          "published": "Fri, 16 Oct 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Tobacco Manufacturers India exits ITC Hotels; Citigroup sells Rs 799 crore Aditya Birla Capital shares to... - Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPb2VPY1p0NjNLWFQtOV9MeHpIQXIweE9CZFFTWXRjSExvQzBfMzJCRzBvYklIam9DNnprWEZ4VjdsZTcxcTIyRzI1X3g3TnNKSEFZUkhTbkJRR1Rjby1OX0FwQV9MNjJQc2FEalQyeFZEbDF5ZXRCTnRlTml0OTVoYkdpNVpDR1NMREtCRXZhc1Vha003V0tad0ZYc0RRZHJsX1BZcEpBMV9xWVRxNGlmZzNJUzl6ZGNPNFFYOHFKRkd3OFVyZDlYZE5FdF9vVWpCYWx6ckpGSlBDaGNSMWJLYXFkb3JLU1lQQUI3Tm51ZWxBeWwyTnQtamY2X1JDWkVzTGN6aE9qMNIBjAJBVV95cUxOR2ZoaE9RLXZHZWQ2c2M5am5STGVUSUlOY240dzh1clh2dmgxbXU0SG1kcHA5T1BuR2h6ajUxeDNhU0JzRkZhZmhvUFYzeXl2UFBJOUdWVWlJUXMxS3BNNW95ZW9fRkFpUWxfNHNQYkJmYjBQaElsVzRyXzFLSERmeTR4cUJWalhiYTNISW9UcC1yUVVrTUFqR2FzX0ZDcnhsaExfVTNRVHFKUTFfMmo1XzgwVENFY1VxdGFSUmJfeVdYOEdKRUlyZFViRThVUDZGbDBWZmktR2lFeWRUUkltM3Y5dElod1dCZ01sWWt6U0pla3RWOEhxVFdYdnJBOVBQMHJvVlBKaHEwNnhU?oc=5",
-          "published": "Mon, 30 Nov 2026 16:34:53 GMT"
-        }
-      ]
-    },
-    {
-      "ticker": "SBIN.NS",
-      "name": "SBIN",
-      "score": 80.0,
-      "indicators": {
-        "last_close": 1121.0,
-        "rsi": 58.9,
-        "sma20": 1107.59,
-        "sma50": 1021.56,
-        "sma200": null,
-        "volume_ratio_vs_20d_avg": 0.17,
-        "high_52w": 1165.1,
-        "low_52w": 940.0,
-        "pct_change_5d": -0.26,
-        "pct_change_20d": 14.5
-      },
-      "levels": {
-        "suggested_entry_zone": "1109.79 - 1132.21",
-        "target_price": 1165.1,
-        "stop_loss": 1063.29,
-        "risk_reward": 0.76
-      },
-      "sentiment": {
-        "label": "neutral",
-        "positive_hits": 2,
-        "negative_hits": 2,
-        "flagged_headlines": [
-          "State Bank Of India Share Price Today: SBIN Falls 2.05% - Univest",
-          "State Bank of India (NSE:SBIN) jumps 4.2% this week, though earnings growth is still tracking behind five-year shareholder returns - Simply Wall St"
-        ]
-      },
-      "headlines": [
-        {
-          "title": "SBIN Share Price Today - State Bank of India on NSE/BSE - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aWHZ5LXcwV0pmVF9BUW1zdktZM3FabWptN3l2d0RpdXhfSm85ZGhJTWY1T0dOSnFCVjFFc05OcDNTOWo2YUpOR2tNZmdJYzRkQmVXaWNtWm53bUdvSTlVWA?oc=5",
-          "published": "Wed, 02 Dec 2026 08:12:04 GMT"
-        },
-        {
-          "title": "State Bank Of India Share Price Today: SBIN Falls 2.05% - Univest",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU1ZPTFpBRGIzOE5PSXlmOGVUczZCRnZvWVF0Ul8tS0tCaVJZVUNHQlBrYXRJcmRYYVd3Y0tCZDZCcHZYN3h2SXhrMmFqY0I1NWt4VS1uT2tmOVhkNTlNeE9vcVk5ZXh4b2Etb2xuUXVhRFpPa2pjanZ5TjFSY1VQUmJ3?oc=5",
-          "published": "Tue, 01 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "State Bank of India (NSE:SBIN) Announces Relocation of KFin Technologies' Corporate Office - Kalkine Media",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX2g1eVBKSGtqOVpKT0dFaDFRenlid2VkaEczQWdUbm5lRm4tTllrSFFGWTFUN3lXYUlDLUZfenNRQVhxMnFBR1BJREZpcW9tZ3hJUktZWExpdWxDTjBfeDVaYWJCSnNDQVdab3VybnhxeUhnMi1falV4Y3lBb3U5akloWmJTd0Rmcm91bThWWGRnVWRCMFJ0ZWNsbTFyUFV6ckFVS0pZdlZyWXg2alFCblNxeWc1ZGhmVmZvTEx2Rmw0azV1TnRIN0UxMDBjUQ?oc=5",
-          "published": "Mon, 30 Nov 2026 10:09:00 GMT"
-        },
-        {
-          "title": "State Bank of India (NSE:SBIN) jumps 4.2% this week, though earnings growth is still tracking behind five-year shareholder returns - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQejBkUnM0Sl9WdVdLWFV3dElHQTczSVY0OVFMRTZoUVlHWVFWTnEtTzlzRFYydC1IdFhWOXN4SjIwRmdkZDVXX3hOcnppTU9MYkMwU1dZMlM1b25QRngyanRLTXFTRDR3TWV2VDMwb2tGMGMya3ZySVhVVU1kYXRrRnQ2UnBzdS1yY1hMalJLeFJFUVBGRG9lRnJWZTNvaU9HbFBZd2NHUU1kZ3k4SEs4a0ROZVVpNEtzb3dyMVdmZWFEbmNXLUVzN0VGMWRYMFdOYUI5MHJ3?oc=5",
-          "published": "Mon, 19 Jan 2026 08:00:00 GMT"
-        },
-        {
-          "title": "State Bank of India Share Price - Live NSE/BSE Updates - ICICI Direct",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tU1lpd1NFMV9SMW1WX1BSNWtWYk9ybXd5dWUyOWc5QWxxYUpIbVpUbUNzTm9TTmR1bmxaWllCem5kQnBNQjVxUDJpV0R4Yy04MzcyY0VkeW5zRE5uSndESmJRdkw3aGttbDFoMENBVUZUbWU5?oc=5",
-          "published": "Sat, 08 Jan 2022 10:05:52 GMT"
+          "title": "Apple Pay India Launch With Axis Bank: Why NPCI\u2019s Tap-to-Pay Move Matters - NiftyTrader",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Halc3WTBHN2xDTUh5ZmxHd0RCTE5sRHlyWXZIY1J0bEJfaTBQSlhXaW1mbl9EZTdodnktQk9faDdUR0h2bFl4SGloazNfWEtkV2Z6dVhvMF96MWFoU0J1QUFXTEY5d04tNG9fNW5Mb3RaRlFZdEFKaDh3SC1FZw?oc=5",
+          "published": "Fri, 18 Sep 2026 07:00:00 GMT"
         }
       ]
     },
     {
       "ticker": "MARUTI.NS",
       "name": "MARUTI",
-      "score": 80.0,
+      "score": 88.0,
       "indicators": {
-        "last_close": 13466.0,
-        "rsi": 58.0,
-        "sma20": 13349.35,
-        "sma50": 12286.2,
+        "last_close": 13521.0,
+        "rsi": 59.3,
+        "sma20": 13352.1,
+        "sma50": 12287.3,
         "sma200": null,
-        "volume_ratio_vs_20d_avg": 0.13,
+        "volume_ratio_vs_20d_avg": 0.44,
         "high_52w": 14393.45,
         "low_52w": 11170.0,
-        "pct_change_5d": -2.17,
-        "pct_change_20d": 12.26
+        "pct_change_5d": -1.77,
+        "pct_change_20d": 12.72
       },
       "levels": {
-        "suggested_entry_zone": "13331.34 - 13600.66",
+        "suggested_entry_zone": "13385.79 - 13656.21",
         "target_price": 14393.45,
-        "stop_loss": 12815.38,
-        "risk_reward": 1.43
+        "stop_loss": 12818.02,
+        "risk_reward": 1.24
       },
       "sentiment": {
-        "label": "neutral",
-        "positive_hits": 1,
+        "label": "positive",
+        "positive_hits": 3,
         "negative_hits": 0,
         "flagged_headlines": [
-          "NIFTY Auto surges 4%: Maruti zooms 6%, Tata Motors PV, M&M, TVS Motor also see healthy gains; key triggers - Upstox"
+          "Maruti, M&M, Hero Moto, Eicher rally up to 5%; what's driving auto stocks? - Business Standard",
+          "Maruti Suzuki India stock jumps 4%, top Nifty gainer today as Jefferies upgrades to 'Buy'; check... - Moneycontrol.com"
         ]
       },
       "headlines": [
         {
           "title": "Maruti Suzuki Share Price - Upstox",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RNTd2UVdUcFQwTzlWUl8tX05yTHQ4c3JkeGRFUmZfRm9FMjVPTE1kRHRtel8zd2FidnF0cEVJR1ZzTV9tZmtqREd1V3pLTk9vY2NXSl9jZEpHeXpjaVlsRFVOelM1aTVNWWp5dXFvNA?oc=5",
-          "published": "Thu, 03 Dec 2026 02:06:24 GMT"
+          "published": "Fri, 04 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Maruti, M&M, Hero Moto, Eicher rally up to 5%; what's driving auto stocks? - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLWl5RXlRQy1SMFViZWFGLTRkZHQ4VkFGUEZjNmdSc0RQdmJCODFyVENjMlhDd19QS0N1b3lEYjh5MklBU3Z5MmZ5RjZlWV9wOWY0WlRtX3ZsaGo3bjNWc203UnFGaUFZM1M5bjB5YS1KZmRYY0EzX1dPdGk1Sk5QRm5leEUtYW52bjFreXd2MDhmVC1PQUZTYjlScEdxQ0JYUm9PTnVYWEFWTHN0X1NZZmFGeURwM0pCdHBaVXNfX0h5X3lBZlBDMG8tYUZpSUxW0gHWAUFVX3lxTE12ZHlNaXE3S20zUXRfNlhmbXR5QTQ1QUdiNHRxUTJXT2ZfZGh6TFpXb2pYME5SVHJEcy16dlZFdGtiSGNqY1Q4ZTJ2UTRxSzhJYUtqd0RCbTBQTnBpUnBlVVdoRnptLXotTk1jcEN0QmtFc1FZUzFLRmZzdXlMaWZXZzkxdkY0V0pxVzdEQ1NLRkNEczVoTlNCcUIwQy1FdnZQVzJLWXM0bkVSQlU1b3BtZ0dGb0VkZjFnX1d0YXcxODBTSTBLLTVURFF2YmdRZ2ludVducVE?oc=5",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Maruti Suzuki India Share Price News: Why It Moved Lower - Univest",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObnZmbFVYTzJ1M1VNUHZ4Ymg0eHRmSUU5dlpxNGZmak1QSG02ZGwyT3NXck9EbkxBUjM0ZWt1R0t2OTFQbnVmUGswVG1OTzd1Y3Q2QkFHWGMwNjJvdFhMbmdIRnA1eEwwTlVxRlJCZlEwN0FHN1Q3SW1YR2hseFNaZDJ3?oc=5",
+          "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Maruti Suzuki Share Slips 2.45% as Sell-Side Pressure Weighs; Automaker Onboards Five Start-ups - HDFC Sky",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRnIybVR3a09OMHhFSkZpZ2IybGIyUEJCVTlGWTd4d004X2lUTXEtcmZZRjJPck9QdzVWbEgyUzVQTWdsVjNqb25XS3hhWUl4V3RuMXpVakpFMXByb3JzVkFvTktzUXRIRHlZZGlmLWNLRjJMS2VsZ0ZYLUxXN0dWeDZreVJqSzdFQkROaUwtblNCNHdBUDdaaXc0OFdTS2VVZm5UcmRkTjBQcWRMbzFKOGw2dUxidEdnWGhQYnp3VE9mODQ?oc=5",
+          "published": "Mon, 29 Jun 2026 07:00:00 GMT"
         },
         {
           "title": "Should You Buy Maruti Suzuki India Limited (NSE:MARUTI) For Its Upcoming Dividend? - Simply Wall St",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY1FuVDB3MjZxdVNWcFMtWGNyVkxfck9uV3hGell0NmttWlh6V1kwU05UREExR01vUWMtVVRlQW1RaG5fc1psMHVJY2xSVkpKajRlUFRLekxuTDQ0ZHJFVEFwNXcwMURWeFhGVzFKckE4azRSd1gtNU5UZ01NU2Z4RHZKQS1acVVld1ZBUi00b0dIblBFRG9oemloUGtwcnBnSjRGNm9LU1BWRHJZcDByLWY0dEJMYjZvTmdLQmwyWmU0ZnFjbmdHcnBuU2ttOW9UU1NvNmF0Wi1GT0QzQ0RDVdIB5gFBVV95cUxNQzg4OUNESWxuWDBIZmNkNnVMQjE3OVN6aVNLdDJ5c2p2NG9GVkNrS1UtM0oxUHpIYWxHQWw3RXRTcTlTUkttQUh4TXhYQUFKcFFHTUFfV2xlLUVtSzRGUkk2aklEZTdLSzdCLTk0aDBxYVBCOVNHc21QUjVTWXVZY2RyM19XM0doYkF5WXowaTBhT2RMX1I4U041X2Qxb09hRkVMeDd3MG5KN19FbnZONDJvdXBBX1NfTkNuMTI5YVE0OTN1NTdzUlczeHNkM3kteDFCck5YUUU3RjJBdTRnb3JnMzhYQQ?oc=5",
           "published": "Mon, 03 Aug 2026 07:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "ticker": "RELIANCE.NS",
+      "name": "RELIANCE",
+      "score": 75.0,
+      "indicators": {
+        "last_close": 1341.6,
+        "rsi": 54.1,
+        "sma20": 1354.15,
+        "sma50": 1264.61,
+        "sma200": null,
+        "volume_ratio_vs_20d_avg": 0.99,
+        "high_52w": 1396.2,
+        "low_52w": 1158.0,
+        "pct_change_5d": -2.97,
+        "pct_change_20d": 2.33
+      },
+      "levels": {
+        "suggested_entry_zone": "1328.18 - 1355.02",
+        "target_price": 1396.2,
+        "stop_loss": 1287.94,
+        "risk_reward": 1.02
+      },
+      "sentiment": {
+        "label": "neutral",
+        "positive_hits": 0,
+        "negative_hits": 0,
+        "flagged_headlines": []
+      },
+      "headlines": [
+        {
+          "title": "NSE and Jio Eye Blockbuster Listings; Lessons Linger from Paytm, LIC and Reliance Power - HDFC Sky",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT19OcDVxMUh4WE1rc290eVF2eTNEc1UweEt4Vk1FRmw4X3NMOGs3SU90T2VmMmhmRnNfMEVDZ1NTUU1oWlRGV0ljblZCVGU1NFpMV1hwTmFuVEl6Uy1IclB2WUJBajNlUGpTZG9TZEZTcmQxcmplVUl5V3BXdmtJbzBiYnhldThoMnFQYlA2cw?oc=5",
+          "published": "Fri, 19 Jun 2026 07:00:00 GMT"
         },
         {
-          "title": "NIFTY Auto surges 4%: Maruti zooms 6%, Tata Motors PV, M&M, TVS Motor also see healthy gains; key triggers - Upstox",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbW1OZllZamZPLU5rWHVhYmxHNDROcFVyYWZ0dHNRX0xSWG5DdEprQzlHVF8zT2UxMlRGTEswdWs0X2VTTG5wbkFUQTBEb3NKNkVXUDNWdkJXbjFPbmtWb0lxeTZMOE5zLVlRbnpaNE1HelljOTB0bzNXd3JpVVpzdlU4a1VzaVJtajVoSm83dXRPYkViWTY1cm15ZUJ6c3NjZ2E0c3AxY3VZWVRVVFNrM291TXFjeUdoWG1MZ25RdFQ5ekI0eXVDY2xZbklKVU83ZVRITEJaMWh5SDdta0RzOTk1aHRnYlltMkVuTG1B?oc=5",
-          "published": "Wed, 18 Nov 2026 08:00:00 GMT"
+          "title": "What NSE and Jio Platforms IPOs reveal about India's changing economy - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PcHF4eGNDQUJraW9NdHEyaW5ueHhZcUF3QUdKNjVnS1pYbTM0QVFWcV9qaG45d0E1TFJvMEVmNWxOUG03M280NTVtSGp5MHJDa1FBemZZZ2pyUQ?oc=5",
+          "published": "Tue, 30 Jun 2026 07:00:00 GMT"
         },
         {
-          "title": "Maruti Suzuki India Share Price - Live NSE/BSE Updates - ICICI Direct",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oUW9wcUJKZjB0cUdRR016aF8zaHpsc05LcGlyOExtRGFwNE45c2J2azhZSnNvUEJOMGJwcjVuMGwwdkp5a3ZsWlp5Vm9hUVNCNi1ZcVE5YnM3Q2VkYmNJUkp5RFlfX0RhMW5CY0xWS014bWZVdHI2UzRR?oc=5",
-          "published": "Sat, 08 Jan 2022 03:11:14 GMT"
+          "title": "As NSE, Reliance Jio eye listings, what are India's biggest share offerings? - BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX2NsV3F1RXBpOUtPeTZEd0xHM2xNNkc0aHZVb2hOTkswcDM4RkJZY1Rlb1U0UW81QkVrUTFuMUlBSGpvLWpCVlhfMlZKeDk3NnBZMkx5aVM1LXlyUGxuaGhua1VyMWd5UC1hU3RjcmRKel9iRjlicGhwN3pZT2ptRjlUQUZtVldWTmEwS3Bya3dKX2VXRjRVd0I4aTNSanBqWTNKZmwwdmtsOU1GVjRLMFN4NE1NbkxxdnhSbTU5RkQ5cmJYbFhXdERrTnlJMk1nZHozMGE1eVliRDVXWUUyRXZvNlVZUdIB7AFBVV95cUxQVmtkbmVTTG1mS0RXc1hrUURtMk9sQlZ2STdwZ0NNV3dvM3Z1NE5ucDVxY1pTblotRDVlSFJxRmFuZ1BCLXpHNDhjUGxGRXdKZ2VCWlp5VGxla0RfSWJTc3loWGNlOENjZFRSX0djRDBxcmxzN2ozNUl4UzBJbnE3OWUxR0NmMkhZR05sekRMVHpyVjBnWGpzZ2xodUVVR0FqN3JMMS1ZR3FXVWVoWnFPVG9pOFdQcEZwd0N3M1Vvd0lNSUp1clpUaHBUbnUwYk9WeDRYQkhsMm92RTFQSE92Y09SbDA3My1QLU1uZg?oc=5",
+          "published": "Fri, 11 Sep 2026 07:00:00 GMT"
         },
         {
-          "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
-          "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
-          "published": "Tue, 01 Dec 2026 08:00:00 GMT"
+          "title": "India's largest-ever IPOs ahead of NSE and Reliance Jio offerings - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONmNaN0Z0X1kyUmRraDlkWC1NeWwxQXNhbE9ybnE1UGkySnRINlFPSEU3Q044aDZzd3IwQ1hjLUJzUmJoZmlRNXJxbG5ERExpWEJNSjV2MlpOVVpOd2Roenk4emRvN1lMMDk2TjZSTnFjTVF6R2RLNS0ybU45ZmRPOXpLY0xENjkxdFBYWkRlaFJiTXptRmhvUGNaTG5EVVl1bnNFdFU4bGpMNHlIcE9TZjJTVDNIaUtpRkE5Sm02Y3cwOE1jZzVBelZNZ9IB0AFBVV95cUxQUVlSTVVGMnA3NEhnSDJsMlU1OGlRYWdtLXFLVmViOHp5eXQ1b1oyakhOek0wSWo4al9sU1pTRF96cC14RG9vbURKNTZ5UGhtdFRsRy1rMS1hOTQ2VXYzRDhjeTF4UE5qc0NqamMtNVhUT3gwR0xIelpJNjBVejFDZTZ5dzZxb2tOTFI0THN4WklZcWNHTmlNb1RiNkhSa1JpNkN5YkpTY2Q0OGwtcHlPNzYyVnhPdTJ1ZHM0YS1tUG1MQ01MT21CcWtyWXgzZjlo?oc=5",
+          "published": "Thu, 18 Jun 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Reliance Jio Platforms IPO allotment status check online by PAN number on NSE India, BSE websites: Direct link, steps - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSzRya3hIVER4dWdoQjVVLXNnNWh5eUJ0UnQyQWpRUG5ESEVVM0NqTmdpMk1RSnhkN3dRX3lhcXYzS0F5NTR4SGg1MWxjaGo1VzZmdGQ2ejFWQ1ZwVHZwV2lrUEc4dFViZmN2dVBTVFdkb3NBMWRXeWVUbDlXLW1rNGZ3LVp5dXpBM1RJdEo3SjZwU2FlbGwySDFLVXZDZnZHTndrVUoweVVOSUlYXy1EVXozZFFXM2pJaHRNYnhBNDF0WmZfS0FnUFhfWTZOUmc0czdSOE5zelR0N0k5a2tuMXphbjlPVnZ3dXJPMkhGOVZfZDI2eFZBdVl6bHNicW96RDVYTnhyNlVOUngxQTRRdWxR0gGXAkFVX3lxTE5YbnNENVJSNnhMWnVORFIyUjdxT3NBZ09IZHByMmZ5ZW5EaDhuN3Z6bmRlVTVfTWU0WTkzWHN5UERuLU1ydG5lazFNakI4ajdwc2NMZnRoWFVoRGZvQ3NJcU1JVllOalZJVGZXUXQzSmJHeUFXbnZuTnA2MlltbWkwam1zYW9BM1dINk9ET0oxVzJBVFg2YU15bHdHQ01RTXQxV1ZVd2lDTTVvOWNrVFdpSlM5OXRGWlBvbnJyUEtJSU52OS1nZFBuYVlLbkJnaExPc3hVTGZWMm9YS2M1SmRKcGZ5R0pPUHQzdXl1RGxaRFAycFhTOUk5bHYycnMtYXdhRHZmMjEtQXQwNUdrdEtQNFlsUnRIYw?oc=5",
+          "published": "Sat, 24 Oct 2026 07:00:00 GMT"
         }
       ]
     }
