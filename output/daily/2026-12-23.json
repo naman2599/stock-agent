@@ -1,0 +1,298 @@
+{
+  "generated_at": "2026-12-23T10:38:59.488941",
+  "mode": "daily",
+  "disclaimer": "Informational / decision-support only. Not financial advice. Based on technical indicators and public news headlines at generation time. Markets carry risk of loss; verify independently before trading.",
+  "shortlist": [
+    {
+      "ticker": "ITC.NS",
+      "name": "ITC",
+      "score": 98.0,
+      "indicators": {
+        "last_close": 303.9,
+        "rsi": 57.6,
+        "sma20": 303.16,
+        "sma50": 286.63,
+        "sma200": null,
+        "volume_ratio_vs_20d_avg": 0.83,
+        "high_52w": 310.55,
+        "low_52w": 255.0,
+        "pct_change_5d": 1.74,
+        "pct_change_20d": -1.73
+      },
+      "levels": {
+        "suggested_entry_zone": "300.86 - 306.94",
+        "target_price": 310.55,
+        "stop_loss": 291.03,
+        "risk_reward": 0.52
+      },
+      "sentiment": {
+        "label": "positive",
+        "positive_hits": 2,
+        "negative_hits": 0,
+        "flagged_headlines": [
+          "Hotel shares extend rally; Indian Hotels, ITC, EIH, Chalet surge up to 5% - Business Standard"
+        ]
+      },
+      "headlines": [
+        {
+          "title": "Hotel shares extend rally; Indian Hotels, ITC, EIH, Chalet surge up to 5% - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS191N0kzM0g1SDduTE9teHJLemRZOTE1eUY5Y2htaXlkb3ZyclNPM1pyREJFUWJPTE03ZGxhVkNDU0I4aVBfNFFTaERTYmhyYm10VzRuSVFMQWdQYlk4ajExZ2VuNHVLMi10YnV2MEhqWklINXBHQVQyQ0ZNOGxyMDJyUnZCLWJGcnk3ZUw1YWo5aTBFUWJKTG1SMGVrM1VFTEdKeDZXd212WmhFRGVGSFNObGdLb0VsSkhiUlJtSVgtUzRyLVRITzNRcW1La0hv0gHWAUFVX3lxTE5acXZTSkh1WDFTaUdsU25neWkwOU1jTl9fVlVXNjVDYVVOYnpEbW9PRmc4eDF4TDVOU0xRdTNUcGpDZHlERG1pbTVkYlF5dm1MVUNSVFpnbVp2VXFJajVTUHBPS3BrVUdFV0dpcmVNUEp3Y20xWWx1Z1hkSUNsMXoxVVpiSmY2c2FZTVhrSmZ2cGhqb3RncFZqcllteGFzY09RZXZFaFpDdVkyWTNVbkdtTFJ6Z0tUUnNLMl82U2VwVFh2RHVpYWdiZnpTYVg2X01sU3BjNlE?oc=5",
+          "published": "Tue, 01 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Top stocks to watch today: SBI, NSE, ITC, Sun Pharma, IDBI Bank shares in focus on Tuesday, 3 Nov | Full list - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbm5sUENKT2N5bGFXb3o5NXhqdUpweTBTOWlRc2RzWU80Tnp0UDlYYXh4NG9McDlTb1dkcmliRGptVG9DbWxjQUNlM3BuOS1tTU1mVHJXdExCaXUxbDJHTjBhZ3FMVlRmVTFBUmxoWnRZRW1aNGs5VmxMaEc1YVBaS0V4VTQxWTV2WVpDd1VOQ1ZNbEdBZU85Q2tQeWlaUEx5QnBvQTA0a1V5eDBjQ01nM1hUR3kzQXpRQndSTlFqNU5TX3o2UFc3VGlER3lzMkpNOUpsZTlveG1uWGdaeVllaFE4bHE2T0RaeS1Lck91OV9LTEFfYVdzRWdyYjlMRmpl0gGGAkFVX3lxTE9zM0FLU0hKWUpseUNyOFR4TE1ETWYwTmpFZ01nQnMzOExaWjZOaFpuMFZIQTRiWUpfbkhoOGZxbmR5T1dINjh2cGZITGdNSWxBV2o0MEtYaGE0UWdOdFFmekFQb3NINFdDSGZ0RDdYeGROX1JTd0tBNjdld2lKRm8wdnpCR3VWaUpaalpoTDVZWWgwLVNqS25xNzJSVUpjNUZ6MUFMRktIY2FpeDRiQlFNTTh0b0R3bWNxeU9kMzZoa3V6RHc0ZHB5bjA4d1M3T3JjVXo4aWpUM1hJRWQtdUFnbnIzMTN6cW5Zc1FmVFhjM0hLNXo2eU54LVJyLTZFeXNYOUVrekE?oc=5",
+          "published": "Tue, 03 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "ITC NSE:ITC ESOP Share Allotment December 2026 - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWhNWXQ0b19Xc1N3Y0pvSDFRUnpGZ1d5Z0w4WUYzWFJNNVd0OXFZVzQxczJjNjZJT0d5NWhOT0ZoMG5sZ3l1N1Vwc29HTGdkNzZ1TGVaNERrLXlGV3l1dlRNSE5LX0toaG13Q09mR1JmbjdMQUFCZ3hkNWtpNU5wTXRKSHRzelBrd01maU11bC0yam10bFkzdFhOdVBsMS1ZMFJOWXJfWHJnRWQ1Ulh5WWNKRjZBSjVGcnZWbEJiMA?oc=5",
+          "published": "Thu, 17 Dec 2026 06:25:00 GMT"
+        },
+        {
+          "title": "Stocks in news: ITC, Marico, SBI, Yatra Online, NSE, Container Corp and Sun Pharma - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORE5fV2QwdkNFZE1fNFVQbldLYkpqQUFIZlVzWU5Ic1dNQUlJa3Vhdkl3SEw4Z2NxSjdTVml2bGRtVkpwXzREaVJwekJWQVNZZkthWFlGdU1EdlBYcTI5SWEtRWJDelR1S0NYcnVucGtUVmtWR09wd2JtYXU3X2h2LTNTM21GT0QzZ0dkNFVSdlBmV3FOazJDVUhfTW9TNGxmVHlvcFFuVTV2WnRMQzhRX2g2Y2IteWRjc0xCeFd4SXdDdDZoTGJsRFBSdkhfMXlaWXBHbmJGbk5LNmhURHctZFkwbjjSAeoBQVVfeXFMT0cwRmRXRzVBTTlFSWZDN1dyZzZad0x3SFRha2VDSDA2Y3loNm1MVXUtZ2lGcW43OUJGbEV2WTMtdklya1E4SHNOUTlRVjI2TnFKWTZEREpJNWROS0F2bFdpMTRCcEpCcFAwTC1XUExFZFNrcDFEc2k0N1k3T09OOENQbktkWXUxN19GSzlDTHRPclFVbVlIT19nampvQW1CTkFBWkNoWG9EelBKWGZHUU9tOXNkcEdtdjBMSTZ2bVMyODdMSGJmV2dkckg0UlB4Wkd4MjYtc2xmSXRlSXBZODRtQ0pwM0UtdkZ3?oc=5",
+          "published": "Tue, 03 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Stocks to watch, Nov 3: Lupin, ITC, Marico, NBCC, SBI, NSE, VMS TMT, Samvardhana Motherson, PTC India - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS21ydHRNLUcwRkVLcG1SNFo4aWVuWWt3UFJscDJGZUZvMzduNXNjcHJLNlY4MEVKSEpFWDJZSWxteUZKZURCUi1Rb0NLaW1aSVVGOFdsSDRvOHFJX0JHZF9XVVpGTTd2aTdwbWtjdW5WUm9hdWotQWdKQkVOazlwRmM5ckxBQmJmM2JZSnZVTnlfZWVhTVl5YzFBYjBTVWFablZ6TEJSLVU4bEpQQkY2R0JNRFcwd0tqYTRVb0lqZkI4YUlXY0QwYW9JbG5vQVBPNEp4Q09tVEI5ekdxMVlZbHE0TG4?oc=5",
+          "published": "Mon, 02 Nov 2026 08:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "ticker": "BAJFINANCE.NS",
+      "name": "BAJFINANCE",
+      "score": 88.0,
+      "indicators": {
+        "last_close": 1087.0,
+        "rsi": 52.6,
+        "sma20": 1085.2,
+        "sma50": 1043.04,
+        "sma200": null,
+        "volume_ratio_vs_20d_avg": 0.63,
+        "high_52w": 1158.8,
+        "low_52w": 912.0,
+        "pct_change_5d": 0.72,
+        "pct_change_20d": -3.92
+      },
+      "levels": {
+        "suggested_entry_zone": "1076.13 - 1097.87",
+        "target_price": 1158.8,
+        "stop_loss": 1041.79,
+        "risk_reward": 1.59
+      },
+      "sentiment": {
+        "label": "positive",
+        "positive_hits": 2,
+        "negative_hits": 0,
+        "flagged_headlines": [
+          "Bajaj Finance Share Price Jumps 3.27 Percent; NSE Nifty Registers Bullish Session - TopNews"
+        ]
+      },
+      "headlines": [
+        {
+          "title": "Bajaj Finance Share Price - Live NSE: BAJFINANCE Stock Price & Chart - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uWDYwYU9rV1lTNktHU2ZCaFBmU3p2OWIxTjZJNWZ3dVpZU0F3bG1wTVQ1QzFta3RNbGlKam1rV3NPd0ZsUDVGMm9mX2JVZkUyZWRwckVSRWxTNmFzbzFJak5BRDY1VU1qblFtSQ?oc=5",
+          "published": "Tue, 22 Dec 2026 13:46:35 GMT"
+        },
+        {
+          "title": "Bajaj Finance Share Price Jumps 3.27 Percent; NSE Nifty Registers Bullish Session - TopNews",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb1JoOWNXcFdKR05oX04ySFg2M0JYUXZTLS1DR05CUTl4ZjVBNEZnVERZT19WSmlUdDF2aHg1RW5Md2ptMWM2QXpYMVk3TFNJRl9HMklEc3l6OXgyR3UtazR5OU1aamhpTEdSMF9zZm5tTkIzVkhZWTJraFR1UE5PUERTYmduNUJuY1RiTWEwemhlVWNOb0Q0NS1OM09oUWVfOGY0TVJ2OGJGUQ?oc=5",
+          "published": "Thu, 26 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Bajaj Finance Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQX0VCVFgxTDV6d2Z4NWFIWUtZRlRmQTZHN0ZRZjg5bVczTlN4R1VlaUtIcWZoV1RPaG4weEZVcXhNeWFaTFR0Q1dsLTZtdmRLSzM4OHF3eVdHRDd5U0RXbTZCMDV3N2NwdkExVXlpRGtaQko2ZWcwVXNB?oc=5",
+          "published": "Fri, 22 May 2026 06:35:02 GMT"
+        },
+        {
+          "title": "Bajaj Finance (NSE:BAJFINANCE): What Came Out of Its December 2026 Investor Meet? - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGhGVEhMYkp2NUdCTHpSYThrb1NmdkFvbU9SSkc2QmNBRkNnX0lYRHF3QzVzN0tqUlVERGs1TmRSdU84NlJmNVVEa0oyR0E0S2VZazcybk15aUtTalZKSE5OSGFwNU9nalFKTklNX3ZkSHdrUnJnbDZLb3VsZFp4NW9QdlRxcm9lSWVBWndRc2VrQnc4bG9Tb3pzV09xLWZwbmg2cTVoX1NUd080V0k4LURfVVNBUFdJNS14T2w3THdSUQ?oc=5",
+          "published": "Mon, 07 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Bajaj Finance (NSE:BAJFINANCE) Allocates Rs 1,823.84 Crore in Secured NCDs: Key Details and Investor Impact - Kalkine Media",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQblpmMGpKVEFCTlhOQmlLb1ZGRzBUc0wzallQYUI4bk51Q0ktU3pfNkJsNkU3NzJNOERRbk1OdDJRa1hSNEFCbTNUaGhpMW9lVGtNNTVxb3pMbDl6RlhaLTZrNFpGeU51Nl9NUXNXSWxudE83YlAxajZ0aFVoa0VEeXRLY3pFLUVsWk1sNWtyem44ZWk4TVR0MGl0M2RiZ0x2M1FmV0RWd0hTbHlGNFZCaXd3Y2ZZR1JfYVAyUnRHaW9TY3Nlai12dXpkaFRtbzdXWnpONkswbW1yalUxbnozVE1R?oc=5",
+          "published": "Wed, 16 Dec 2026 08:11:00 GMT"
+        }
+      ]
+    },
+    {
+      "ticker": "ASIANPAINT.NS",
+      "name": "ASIANPAINT",
+      "score": 85.0,
+      "indicators": {
+        "last_close": 2515.0,
+        "rsi": 45.6,
+        "sma20": 2566.6,
+        "sma50": 2486.49,
+        "sma200": null,
+        "volume_ratio_vs_20d_avg": 1.59,
+        "high_52w": 2803.37,
+        "low_52w": 2271.63,
+        "pct_change_5d": -2.64,
+        "pct_change_20d": -4.05
+      },
+      "levels": {
+        "suggested_entry_zone": "2489.85 - 2540.15",
+        "target_price": 2716.2,
+        "stop_loss": 2414.4,
+        "risk_reward": 2.0
+      },
+      "sentiment": {
+        "label": "neutral",
+        "positive_hits": 1,
+        "negative_hits": 1,
+        "flagged_headlines": [
+          "Indian Oil, IndiGo, Asian Paints: Oil-sensitive stocks fall as crude prices jump due to Trump's peace deal rejection - Upstox"
+        ]
+      },
+      "headlines": [
+        {
+          "title": "Asian Paints Share Price - Live NSE: ASIANPAINT Stock Price & Chart - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14U2I2TUt3bmZGekZ5VXZvNkliTmx0YzZNYVNfWjJuaU41OF9OcjVBaEltdUxaMlNlMl8zMm1QQmUwOS1jMDJHMTFDNHV1SUREWTV6TjVERW83VWR4Z3AyQld5T1N4VkR3cVBZ?oc=5",
+          "published": "Tue, 22 Dec 2026 13:03:16 GMT"
+        },
+        {
+          "title": "Asian Paints Ltd (ASIANPAINT: NSE) Stock price and news \u2013 Google Finance - Google",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ROU03a1BiXzNybnZnOVMzMG5qNmplNEt0a2VCQ204WXE4NFB6dTZnODU4eTFPLVl2WDhJZnplamtHeE9WcHBta200RXBlVUZSd2kzTVh2eGVIUjlIWUxDaVRmOHp3TFRjUGxOTg?oc=5",
+          "published": "Thu, 10 Dec 2026 16:52:13 GMT"
+        },
+        {
+          "title": "Asian Paints consolidates following recent share gains - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUXd4dzRRaW9URkFnMGdjckVCZDdNQ0F2TkxjQXhEYjBuV1lsTVpOOVdYdHpXNWktNWdwbF9vT0FEY1BNYVdOekhRUTBjbGhmYnNIZlF4bXpGaUtNMDJ2WlpMaHdmVmhhQ0l5ZDBQSC1LSXpMTXllM1QxN1BtTXNaU1J3WmlVLVpMZ2g0bkxwQW9Xd2VFYW9rZkU2TjlNaTRjMTdtZThxSGdwTUZlalJpeTM3a01iSDd6Unl0b2hR?oc=5",
+          "published": "Wed, 16 Dec 2026 07:34:00 GMT"
+        },
+        {
+          "title": "Asian Paints Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YcXhpV3llZ1NETjhqT3BZcjJ3M2puNGx2S1k5ejZOZkxvZU40VXVHLXpxM1Z0WDM1bl9XYzd3NldnbUxscXlTQVhSb21XUzRtLTFvdlR4blJqeVIyb2pLZFotRlZwX3NhWjBKOUlZcUtyaktwbGhPSVJQczI5UQ?oc=5",
+          "published": "Wed, 20 May 2026 17:59:56 GMT"
+        },
+        {
+          "title": "Dividend alert! Last day to buy Asian Paints, Coal India and 6 more stocks for dividend payout worth nearl - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOdVg2bXFGOXV3MlY3N3I3RjVxb0d3Z1pLYmkyaUxmN2JCVU1weTFNLXAxNTNyMzhIdjQwaWFRMmViaEdsWldWYUxxekQ5U09VbzJQRFdYTmhfYmFRc0xNQkY3NlF6eHpsTm9Td09zX1RoNlVVTk9Ja3dodTNkUU1wSzRkbzlaNzVHUHh3UDBMbWh6ZUN4MUtZaDNJRW0wSHFVODd5QU0zM2twY3pESzNOU0VPZC0xNDhDNy1jSERKV20wYlBfU2xjSGpZMzRpTEpOal9yRjZvMHpIMXRaelpiWFNkZC12bDhmRFR0aG9TWUxHVm5VNjROVXFMSndLbGxhQ1h0N2MxV1JWdzJ4bUkwMGpRVUJxcDZBa05BWDYxWlJBRDQ5ejJz0gGsAkFVX3lxTE0tVE5WVU1ZdmptUnRtYVVSTnFyMU9rREFaWUhJbThPMWl1ZV9NM1pfSzYzMkI2aWR3YTE5ZDZxZWxFZEt4azJKNTFraWlURHcwempWd1NPbTdOeE1KN2xOa1hsNTdJdG9sbEowS05XcllUSWJNQUJKMU9OYkc0c1Jlb3lvMWpqMjdkNkFZUUZib2gzR2hDR25MZm5GQWo1NFdQSnlTQTVzSldHWG9ZYlBTQzhudG1YSEhLZ2N3N1FsZU9keE1xSHd2YnB0QWdzWkN5Q0lfSzdBV2d0WlZBZ2F6b0lQOGhtQnFXVTkxNTNiRFZBS0hfbGd3VXZQWE1XdnJ6Yjh4cmRCc3pKWlJaN2ZCQU5Xb3NXakFJc29sTF9HRUR1RjdIdnlqdEtFRg?oc=5",
+          "published": "Tue, 03 Nov 2026 08:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "ticker": "MARUTI.NS",
+      "name": "MARUTI",
+      "score": 83.0,
+      "indicators": {
+        "last_close": 13450.0,
+        "rsi": 51.6,
+        "sma20": 13642.05,
+        "sma50": 12764.54,
+        "sma200": null,
+        "volume_ratio_vs_20d_avg": 1.4,
+        "high_52w": 14393.45,
+        "low_52w": 11170.0,
+        "pct_change_5d": -1.1,
+        "pct_change_20d": -5.28
+      },
+      "levels": {
+        "suggested_entry_zone": "13315.5 - 13584.5",
+        "target_price": 14393.45,
+        "stop_loss": 12912.0,
+        "risk_reward": 1.75
+      },
+      "sentiment": {
+        "label": "positive",
+        "positive_hits": 3,
+        "negative_hits": 1,
+        "flagged_headlines": [
+          "Maruti Suzuki is top Nifty 50 loser today - what's driving the fall? - Livemint",
+          "Maruti Suzuki shares jump 5%, M&M, Tata Motors, Eicher Motors rally as Nifty Auto surges 2.6% - Moneycontrol.com"
+        ]
+      },
+      "headlines": [
+        {
+          "title": "Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Maruti Suzuki, Can Fin Homes and BLS Inte - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOcElGMld5dUxxeUxPbThIdk01ZDVNOVNHdjJLclVtQ2pLZHdVTl9sMUU2LWNjUnpIWGE4QzNyR29ucjJUdXduV1dJTU5IODUtSEJuS2xzWXlxak1PUHBMUTFYR3Y5aVpHLTJuV2RTM3NMYmRLVHFsZ2hINWxqbF95a0ZhZk1ZTEZWZzh5cmNObjlWamdjcUFRd1lLSldlZ2tZUk5Kb3BaQ0Mxb1NPMkJlamlnYWJrSGRLRlM4RGVGcmo0eF95b3pqTzZBR3g2SHI3Y2pNdDBYWVE0azVHMXFSYmI4RXhhM0Ytc0M0Q18tSzVTWklmbW1kT3pWWEtzckltemdRWnRqTUdycHpXREHSAZMCQVVfeXFMUDFna3RYZV8yT1ZaZVMycEM2cS1IZkIwZ01tbUhmM1JtaHJWZThtRHpIakVqVFRjWWYzMFFUeTAwbzlZS21KR21oUldpaFpCeEJXZHFnazBlbmFmZ1dldGpqQzRvWEx5YnQtUUNETmpSMlpYWFIxLTFGblpsZmRiXzRGd1MxVTR0ZjhjQ0QtM0h6NGFrVk1zNHJlR1VDeDd0Y1pQY0V4YWV4Y2Y2Tnd2QXc3dFA0Z3c0N3hmbUVyUUtWVV9Cbm5NZGtJMkQxYzBxSlcwNXRtak9ROEVTQjhxWDdyWXdONTR5NHpkdm9hc2xiMHlFY0NFWHdaaWFNRTcyRzdwQ0x3aWFjOENYOUd3d09jMjQ?oc=5",
+          "published": "Wed, 23 Dec 2026 00:30:00 GMT"
+        },
+        {
+          "title": "Stocks to watch: Sun Pharma, BHEL, NTPC Green Energy, Maruti & Black Box - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaXhWZjhaaVROUUhfQ3plUWlRdUQ0WUNncVRGUWREVm85MzFmeDZCSFhfN3k5X3NSUjk5MTBGbFJLRElpTkQtU29sbV9ESUpuOVU5WVpqZUhQbXQwVV9vTWh4R2ZraUh3VC1rTHJiaERCY3FJaGRHQ0ZJRzljRTgwaXFCa0tqUU1jMllMemZaaktLSnV3ZmRRd2FRdGlFRDc1d2hkWmxtcmxtTG0xSXZfQ2l0ZW5NazNJTUFDYnYwcTlNbW9uSVpFZlMzOW9XcTZpWmJxYThSYkVDVWhBVnfSAeMBQVVfeXFMTVVMZjhrclMwRmcyNi1qTXI1bTFsWW43cmNlSVVfdVBpOG5CMExFYy1xazE0ZEpQckxld2pydlJydDZKNTlJN3hSWkFzY1NYZzBvWlBFQWdveHhENmNYS2ZSaENkVTdyTkIweWZJT3VXazE4ZnlpdFlEYkhFWFJERUVyRVZfZnlOdWFucHJkcHdaV05iOTQ4Smc3d2NWR29XMGJNckxKXzI0NEUycmxveTNQc0drMUlRaHhvaUlValBuNHUwM01KaXlqTUQ4d0VQdUdFOC14S1ByMmJJVVdiclFaRG8?oc=5",
+          "published": "Mon, 14 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Maruti Suzuki is top Nifty 50 loser today - what's driving the fall? - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQjVyaXNMWHhRQ3FYS1VKbUlnb3M3b1FiWUxxMVZIMmhya2F4cDhOdVBzZFRmRHp4WC1VMWY3RnYzTGNZbGRVdE44OHVYQ191aU5NbHpMWTQ1cWxKN0Y5QkhlbER4Vl9pZTlfa0tBZVJVeEVFeVdXb3pKZTFRUDNRc1FlTGozbDVJVTRxVXAyS0V1Y0tJaXUtY0dJZk5ndG9xQkxMaWVYSWFuQVpmQVp2bkkzVWQzSDVIemttZGtXQTBtREZQVWJvQThWRmY2ZWvSAdQBQVVfeXFMTmdGN0RGeGt2c29zTnBObk1KdzhhbU9HemsxSXREbVJmczVtNWRpTUdCc0JYY09mOFBmSTNTbmZRV2l0ZUllX1U5X3MxNzNscE9xOU4zWUpPZ1dFR3phZUV5b1lIbGNXQk55cTJPT285cUo2bzdxNjdBbjlubjE1UjRua0ZlbFIycHM1SjNtdHVfYzNCeC1BQ2k1Vmg1X09RckljSzlQTXF5Y244T0tlSDZXeHpwYWdobUoydzBaeW0taGNhRU55c0hDTVpqeTZUczJCNW8?oc=5",
+          "published": "Tue, 01 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Maruti Suzuki shares jump 5%, M&M, Tata Motors, Eicher Motors rally as Nifty Auto surges 2.6% - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN21KNmJoLVNDaTBMM2pBS2lZZFNRMktzMUpUTlNNZzNxZWJTV1QycWV6UmVpQjNQRUlCeDZtZ3lxYXlHNmV4LUR2eVNEQXhDYXZNbTh1RkFLM0gzSG40clZqMGhkdzhVTUY0Q1BWck94R3EzdmJkSjg4S3J2Z1VDV0xHamZBbVE1TkMyMzRQUzM3TFpJYjJhWXRmTUlxbU5kV0dpcTVkRzBkaWtaNDBfcVYyU0ZlN2gzSW5lZ2l4RkloMVRuOXZ2OFNHdHI3WU9pMVpORThYOURBaTNnMG1IZG9rNVlqalU20gHuAUFVX3lxTFAzcVVIdzFRWWlLX3hDNjRyZjJ3b3VxR3NWQVJtNE1LaEJ1VGNDdWFQVzFvb21DNklmV2xhZTN1V1FxVFlDYjVwLTQ4U1NyUVNzaGgzaWVEalZRY2NMdVZvY1BYb092dFJDdW1oQmk2OVBGZlNXNl8wU3JpS1U0aTBqU1ZtV1R6dFZWcEYwMC1Bd0xJWVQ4TDdVZFV0SU8yZkkyeF9LX0d5anM2RHdHUUFoSmtWczBYNloyRFpkWUE2ZnhDRHdXOTJFTUZ0SnNlVGlnUnZsQVVEQmw5RnpvUHVWV1RfazF6R0VNWGpsYlE?oc=5",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Maruti Suzuki India Share Price: Sector and Peer View - Univest",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObnZmbFVYTzJ1M1VNUHZ4Ymg0eHRmSUU5dlpxNGZmak1QSG02ZGwyT3NXck9EbkxBUjM0ZWt1R0t2OTFQbnVmUGswVG1OTzd1Y3Q2QkFHWGMwNjJvdFhMbmdIRnA1eEwwTlVxRlJCZlEwN0FHN1Q3SW1YR2hseFNaZDJ3?oc=5",
+          "published": "Thu, 17 Dec 2026 08:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "name": "HDFCBANK",
+      "score": 75.0,
+      "indicators": {
+        "last_close": 865.0,
+        "rsi": 59.5,
+        "sma20": 867.61,
+        "sma50": 797.52,
+        "sma200": null,
+        "volume_ratio_vs_20d_avg": 0.73,
+        "high_52w": 879.0,
+        "low_52w": 680.2,
+        "pct_change_5d": -1.59,
+        "pct_change_20d": 2.22
+      },
+      "levels": {
+        "suggested_entry_zone": "856.35 - 873.65",
+        "target_price": 879.0,
+        "stop_loss": 830.4,
+        "risk_reward": 0.4
+      },
+      "sentiment": {
+        "label": "neutral",
+        "positive_hits": 0,
+        "negative_hits": 1,
+        "flagged_headlines": [
+          "Stock Of The Day \n\nBuy HDFC Bank Futures on decline:\n\nSL 800 Tgt 828, 835, 842\n-New MD Anup Bagchi is meeting with Investors in Singapore is very encouraging\n\n#StockOfTheDay #HDFCBank #StockMarketToday #AnilSinghvi - Facebook"
+        ]
+      },
+      "headlines": [
+        {
+          "title": "Stocks to buy in 2027: HDFC Bank, Nestle India among Nirmal Bang\u2019s top six bets for New Year; sees up to... - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPOHhMcW1BY0Jla2NWVkdrX05FWEFkV0hrMnFYMjBfVnNRaFQ4UkV0MkdabHl4QmxqZFcxVXRzTk5lYzVCSnZMcVBiQTZmY0dDTGFNeVVyb2FsNGM1R2xqa0U0SHdIU3JYeExZMGM2N01LcjR2RUtRT25adnZjMkJDTF82aUtZNGYxX3B4SldZRHkxZzUzb0dlNGk0LU92dkJla2FLdHRQQWllU0I2RlNUTnpQVXRENnI3R3p6cGQya0lEbVVyQUZJRU1PSXdDRElkSFM1V0RzdTJpS0VBTGluOG5meDluRTc0Z3JZdUVrZTgtcnliaTNBTmtIWjNEaDdhQ0RyejBNc9IBjAJBVV95cUxNVVVjWFhnNWlrUXFET203SG5NWFNNc3VMdjFEOUFDS3hSRXpXbXAtWXFoRFByY2tVWWExRmVSdWVKbVhIVUc3NkswY2RSUnVWZkxzV1dqTEVmTmNaaEJFQm8xT3FpQl9lZHUtalp2WGFob2wwRzNLaGhQNGw2aUhWaG9vWDVoUHlzZnRKRkI4UGE5alJSS01wLWpRMlVqZ3Vqcy12N2RoM1ctd1N2VVU3VGVUMG0taEVSSmZoNk5RYy1qRFpVcFVEUFdFREpOZUhPOTFtOWxreVRKT0RYc041Rmo3Sk0xejgwUGxUbHNmY2Vzd3pZbmFLOThpM2VjRHlWUGxlNFlrMHNiWG5L?oc=5",
+          "published": "Mon, 21 Dec 2026 12:55:52 GMT"
+        },
+        {
+          "title": "HDFC Bank share price prediction for tomorrow: 23 Dec 2026 Levels - Univest",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZTBwejVUMnJrbkMxTUlrRWpwcEtjMnFIM1NvNDdjUXBqSEN0TEktdzRrZUUtRERkanhpNFA3NjlCYnNXLTc5b2lHcEdjTDdKWEJXSUNIbUVDYUptWEZ3ekRUYzBJZ0JQcVg2VC1VamZwaWxoQnd2S2JpNjVYT0ZuQXhZUmV0QVFNcmN5YW5VNlo?oc=5",
+          "published": "Tue, 22 Dec 2026 15:41:57 GMT"
+        },
+        {
+          "title": "HDFC Bank regains \u20b913 trillion market-cap; stock hits 8-month high - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZUNHVUdUT2FOaTlyektTRHNwTUI2RjhZRV9YVDZ2bmpGYUo5TFhucV81SUFZZmZIQ1dTTEVhR2hfQzRZdklfdXBWa215X2FaVzhyZDhPMDZRSi1WNEtZVUNnQVRKOEk3UFNhakFkWkdJRExmWkcyNlNNVE5KWGQyQXlMMXhCU1BHdlAtX3BEUlphVTkzbVdvSWd4Vkg1X1BVWlBvRkhYUUVUald5S2hYTlBzS0d4VHlYQ216VWtUdzYwTXlTUXdGUjQySdIB0AFBVV95cUxOX1duRFJzZDBjZlhDQkFuWU5QWjFCUndGM296TzVDS21fOHA2RmN4dkN0Q0xtaUxYNFZmQU9XbHhYdlVnZ2YxYUpmR3ZHbkg4Nlg0allUS2JjYm1OR3BDLUZEQmRMdUZ5SkYxWDBFam9qd1prUFFYQnljYTE0RmtJY3YxUnVvVFpyeHJ0OGF0NzBCbWZlTkhBNEEydnZjQ3ZZZmdfN2REYzNzSFlnWFR1RktzYUxJOFFpV2NYYVVBWXB2S1pFUGN3QnRkbkgtUHBB?oc=5",
+          "published": "Fri, 20 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Top stocks to watch today: Bharti Airtel, HDFC Bank, LG Electronics, Lupin, Alembic Pharma, KSB and 7 others in focus - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNLTNaeFZvUlBBNXRJOGVRRWRtVVJtY1NoLXB5dkNWdTFFaWRveFBnWDRISjhtWHZaeWdIMWhVYk1DMlp1ODI0ZGZQakZRVkJQYjVFYXkwS2tNc3BZN1pjTmx0SFpsUUJpYW9JbjVRdnVpbVpqOE1wUkctTTNmLWFYTm5SUklEbnYxU1RiQUpZd1AtTHdyck4xTkM5U0ljQ2RJbUhfU1B6NE1Vc0o3d0RCSEh2dUhON0pJOEhGaFRkdWoyWUtTNk5mVzg2WDNGVXlSTk1QeW5pZjZWT3ZHRlAtbnhOTE5LQnZ0aVJael84U3ZUelN4LVA3MUp3WjhNZ2RPa213d2I4eVVvM2dnRnfSAZMCQVVfeXFMTVNCdlNFWF81TjMxVVVBN1BOcjh5T3hnVUJEd2JyeE5sTGQ4d21FV0JESXNxbzRfUkZ3NWt2SUxLMGxOcEV4ZDNOa2FCQmVwUXBuZk1mMmF1TjR3OF9JbUdTT29BX3pTX1VXTGxhWlN6NUZDQ0VpTzZBQkFoczFOdzZTSjY4ajdqV3I5QkFVYXVNQ3VEOVgtR2Zfam5IM0tGN0kzYjFqNU5Sb0lOR2VFbzFVZ01ES1NrMlJwVHQ0VHp2ekVaMm9aUXFyal9odVU4TGFsSDlsaHZpLUFfYWZka2hQd2twUTlaVS1PTEttMnBVdzRGd0dpd0pBNmlBNTkycWNKSGoxMFp5dUpOSEhZbzBGUWc?oc=5",
+          "published": "Thu, 26 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Stock Of The Day \n\nBuy HDFC Bank Futures on decline:\n\nSL 800 Tgt 828, 835, 842\n-New MD Anup Bagchi is meeting with Investors in Singapore is very encouraging\n\n#StockOfTheDay #HDFCBank #StockMarketToday #AnilSinghvi - Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORW9RWGtBSHlDdGZtVUZhNnhZa2xCUWNIal90aGdYQ0lfQkhVM1RzZExQTFMyOTBKM1VMYU5xOXdGUVNmZWNlSFBSa2xqNnN1a25PR2xVX244Y1Q2YWU2M1h6VDdtR1VTSk96WkYzNVJELTU4SVp1dkZ0N25ONGYxQjdsQ3ljejdzZ1llcWE5V3A2QVpZYVF3dmdqTE1uY3ZXbTQ5aUVnMjJqWkN1UEFnT2doaTVLMnJJOW56U3BDMVlFNVphMzJnNXQyR0wwVTRzWjY2ZzNLc25kaHVPNk9EWg?oc=5",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT"
+        }
+      ]
+    }
+  ]
+}
